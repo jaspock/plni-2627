@@ -9,7 +9,7 @@ La correferencia es un fenómeno textual mediante el cual dos expresiones del te
 
 > "Ayer me llegó el nuevo móvil, pero me lo trajeron sin batería y lo tuve que devolver."
 
-la expresión "el nuevo móvil" y los dos pronombres "lo" se dice que "correfieren" porque las tres expresiones se refieren a la misma entidad (el móvil nuevo). Así, "el nuevo móvil" (que actúa de antecedente) y ambos "lo" (expresiones anafóricas) forman una cadena de correferencia. Y esta relación correferencia es básica para interpretar esos pronombres "lo", pues mediante esa relación correferencial interpretamos que lo que llegó sin batería y lo que se devolvió fue el móvil nuevo y no otra cosa.
+la expresión "el nuevo móvil" y los dos pronombres "lo" se dice que "correfieren" porque las tres expresiones se refieren a la misma entidad (el móvil nuevo). Así, "el nuevo móvil" (que actúa de antecedente) y ambos "lo" (expresiones anafóricas) forman una cadena de correferencia. Y esta relación correferencial es básica para interpretar esos pronombres "lo", pues mediante esa relación correferencial interpretamos que lo que llegó sin batería y lo que se devolvió fue el móvil nuevo y no otra cosa.
 
 La resolución de la correferencia es por tanto un factor clave para la interpretación del texto y por ello ha sido una tarea relevante en PLN durante los últimos treinta años. El objetivo de este tema es conocer el problema, su configuración lingüística y las diferentes propuestas de resolución computacional.
 
