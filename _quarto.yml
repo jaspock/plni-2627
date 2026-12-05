@@ -47,6 +47,8 @@ website:
             href: docs/events.qmd
           - text: "Procesamiento de metáforas"
             href: docs/metaforas.qmd
+          - text: "Resolución de la correferencia"
+            href: docs/correferencia.qmd
       - text: "Prácticas"
         menu:
           - text: "Introducción a PyTorch"
@@ -97,6 +99,8 @@ website:
             href: docs/events.qmd
           - text: "Procesamiento de metáforas"
             href: docs/metaforas.qmd
+          - text: "Resolución de la correferencia"
+            href: docs/correferencia.qmd
             
       - section: "Sesiones prácticas"
         contents:
