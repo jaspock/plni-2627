@@ -24,7 +24,7 @@ Recuerda que esta asignatura sigue una metodología de clase invertida, por lo q
 |[Coreference Resolution and Entity Linking](https://web.stanford.edu/~jurafsky/slp3/24.pdf)|Desde introducción hasta la sección 24.6 (incluida)|El fenómeno de la correferencia, descripción lingüística, método computacionales basado en rasgos y métodos neuronales. El objetivo es tener una visión general, no hace falta entrar en detalles matemáticos ni lingüísticos.|
 :::
 
-<!-- Las transparencias utilizadas en clase están [aquí](assets/pdfs/T10b_events.pdf). -->
+Las transparencias utilizadas en clase están [aquí](assets/pdfs/correferencia.pdf).
 
 ## Actividades previas a la sesión del {{< var fechas.teoria.s14 >}}
 
