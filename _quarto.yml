@@ -49,6 +49,8 @@ website:
             href: docs/metaforas.qmd
           - text: "Resolución de la correferencia"
             href: docs/correferencia.qmd
+          - text: "Aspectos éticos"
+            href: docs/etica.qmd
       - text: "Prácticas"
         menu:
           - text: "Introducción a PyTorch"
@@ -101,6 +103,8 @@ website:
             href: docs/metaforas.qmd
           - text: "Resolución de la correferencia"
             href: docs/correferencia.qmd
+          - text: "Aspectos éticos"
+            href: docs/etica.qmd
             
       - section: "Sesiones prácticas"
         contents:
