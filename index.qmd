@@ -64,7 +64,7 @@ La siguiente tabla muestra las 15 semanas del curso, con los contenidos que se t
 | 12 | {{< var fechas.lunes.s12 >}} | [Tema 12](docs/events.qmd): semántica oracional 2: eventos y relaciones temporales. | [Práctica 2, Reto 2](docs/practica2.qmd) |  |
 | 13 | {{< var fechas.lunes.s13 >}} | [Tema 13](docs/metaforas.qmd): procesamiento de metáforas. |  |  |
 | 14 | {{< var fechas.lunes.s14 >}} | [Tema 14](docs/correferencia.qmd): resolución de la correferencia. |  |  |
-| 15 | {{< var fechas.lunes.s15 >}} |  |  |  |
+| 15 | {{< var fechas.lunes.s15 >}} | [Tema 15](docs/etica.qmd): aspectos éticos del PLN. |  |  |
 
 :::
 
