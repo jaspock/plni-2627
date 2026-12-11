@@ -1,0 +1,60 @@
+---
+title: "Aspectos éticos del procesamiento del lenguaje natural"
+---
+
+Fecha de la sesión: {{< var fechas.teoria.s15 >}}
+
+Los sistemas de procesamiento del lenguaje natural (PLN) influyen en cómo se representa, clasifica y traduce el lenguaje, y por tanto pueden tener consecuencias para la sociedad. Sus decisiones no son neutrales: los datos y métodos de desarrollo pueden reproducir o incluso amplificar sesgos preexistentes, dejar fuera a ciertos grupos de personas o lenguas y generalizar de forma inadecuada. Además, tecnologías como los modelos de lenguaje (LLM por sus siglas en inglés) pueden facilitar usos beneficiosos pero también perjudiciales, lo que plantea importantes retos.
+
+En esta sesión analizaremos estas cuestiones desde una perspectiva ética. Estudiaremos entre otros los conceptos de exclusión, sobregeneralización y doble uso; los daños de representación y de asignación asociados a los sesgos en los *embeddings*; y los sesgos de género en la traducción automática. También examinaremos qué pueden y qué no pueden resolver las técnicas de *debiasing* y los métodos de alineamiento aplicados a los LLM, así como algunos efectos de su uso, como la potencial pérdida de habilidades y la tendencia a complacer a las personas usuarias. El objetivo es aprender a identificar los riesgos y las limitaciones de las soluciones técnicas, y a valorar el impacto social de los sistemas de PLN.
+
+Recuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos. En clase se repasarán los conceptos de las lecturas y se profundizará en algunos puntos concretos.
+
+## Materiales a estudiar antes de la sesión del {{< var fechas.teoria.s15 >}} 
+
+El contenido de esta sesión lo puedes encontrar en los siguientes apartados del [libro]({{< var jurafsky.url >}}) de Jurafsky y Martin. Además, se incluyen dos artículos de investigación que complementan los contenidos del libro.
+
+::: {.tabla-80}
+
+|Capítulo|Apartados o páginas|Contenido|
+|---|---|---|
+|Introduction [§1]({{< var jurafsky.url >}}/1.pdf)|sección 10 (Safety and Alignment)|Seguridad y alineamiento de los LLM.|
+|Embeddings [§5]({{< var jurafsky.url >}}/5.pdf)|sección 8 (Bias and Embeddings)|Sesgos y problemas éticos de los embeddings.|
+|Machine translation [§13]({{< var jurafsky.url >}}/13.pdf)|sección 7 (Bias and Ethical Issues)|Sesgos y problemas éticos de la traducción automática.|
+|[The Social Impact of Natural Language Processing](https://aclanthology.org/P16-2096/)|artículo completo|Lectura introductoria que abarca problemas como la exclusión, la sobregeneralización, la exposición y el doble uso.|
+|[Helpful, harmless, honest? Sociotechnical limits of AI alignment and safety through Reinforcement Learning from Human Feedback](https://doi.org/10.1007/s10676-025-09837-2)|artículo completo|Lectura introductoria que abarca problemas y limitaciones de los métodos usados para el alineamiento de los LLM.|
+
+:::
+
+## Actividades previas a la sesión del {{< var fechas.teoria.s15 >}}
+
+Una vez hayas estudiado los materiales, realiza el test que puedes encontrar en el [Moodle de la asignatura]({{< var moodle.url >}}).
+
+**Recordatorio**: el plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.
+
+## Evaluación asistida por un tutor inteligente
+
+Usa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.
+
+**Nota**: en el prompt adjunta también los PDF de los dos artículos de investigación que se indican en la tabla anterior.
+
+<div style="border: 1px solid #888; font-size: 0.9em; padding: 1em;">
+
+{{< include _socratic.md >}}
+
+1. ¿Por qué la reflexión ética en PLN se desarrolló más tarde que en las ciencias biomédicas, y por qué resulta insuficiente reducirla hoy a cuestiones de privacidad?
+2. ¿En qué se diferencian los conceptos de exclusión y sobregeneralización según su origen técnico en un sistema de PLN y qué contramedidas algorítmicas corresponden a cada problema?
+3. ¿En qué consiste el problema del doble uso (*dual use*) en PLN?
+4. ¿En qué se diferencian los daños de asignación (*allocational harm*) y los daños de representación (*representational harm*) en los word embeddings estáticos?
+5. ¿Qué pretenden preservar y qué pretenden eliminar las técnicas de *debiasing* en espacios de embeddings, y por qué siguen considerándose una solución incompleta?
+6. ¿Cómo se manifiestan los sesgos de género en la traducción automática desde lenguas con pronombres neutros o sujeto omitido hacia lenguas como el inglés?
+7. ¿Qué limitaciones presentan los métodos de alineamiento de LLM basados en *Reinforcement Learning from Human Feedback* (RLHF) y por qué no se consideran una solución completa a los problemas de seguridad y alineamiento de los LLM?
+8. ¿Qué es el *de-skilling* (pérdida de habilidades) en el uso de modelos de lenguaje y en qué efectos concretos se manifiesta?
+9. ¿En qué consiste la *sycophancy* (adulonería o tendencia a la complacencia) en los modelos de lenguaje y por qué el ajuste mediante RLHF puede tender a favorecerla?
+
+</div>
+
+
+## Contenidos de la sesión 
+
+En la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.
