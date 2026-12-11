@@ -2,74 +2,78 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jaspock.github.io/plni/index.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/speech.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/semanticaLexica.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/pytorch.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/practicallm.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/post.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/interpretabilidad.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
-    <loc>https://jaspock.github.io/plni/docs/embeddings.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jaspock.github.io/plni/docs/clasificadores.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
-  </url>
-  <url>
-    <loc>https://jaspock.github.io/plni/docs/abpl.html</loc>
-    <lastmod>2026-12-10T14:12:54.803Z</lastmod>
+    <loc>https://jaspock.github.io/plni/docs/etica.html</loc>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/correferencia.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaspock.github.io/plni/docs/abpl.html</loc>
+    <lastmod>2026-12-11T10:03:02.303Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaspock.github.io/plni/docs/clasificadores.html</loc>
+    <lastmod>2026-12-11T10:03:02.320Z</lastmod>
+  </url>
+  <url>
+    <loc>https://jaspock.github.io/plni/docs/embeddings.html</loc>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/events.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/metaforas.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/practica2.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/pretraining.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/repaso.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/sintaxis.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
   <url>
     <loc>https://jaspock.github.io/plni/docs/srl.html</loc>
-    <lastmod>2026-12-10T14:12:54.820Z</lastmod>
+    <lastmod>2026-12-11T10:03:02.321Z</lastmod>
   </url>
 </urlset>
