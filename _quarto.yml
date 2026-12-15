@@ -59,6 +59,8 @@ website:
             href: docs/practicallm.qmd
           - text: "Práctica 2"
             href: docs/practica2.qmd
+          - text: "Práctica 3"
+            href: docs/practica3.qmd
       - text: "Guía docente"
         href: "{{< var guia.url >}}"
         icon: journal-bookmark
@@ -113,6 +115,8 @@ website:
           - text: "Práctica 1"
             href: docs/practicallm.qmd
           - text: "Práctica 2"
+            href: docs/practica2.qmd
+          - text: "Práctica 3"
             href: docs/practica2.qmd
 
   page-footer:
