@@ -305,483 +305,51 @@
     ]
   },
   {
-    "objectID": "docs/post.html",
-    "href": "docs/post.html",
-    "title": "Posentrenamiento de LLMs y aprendizaje por refuerzo",
+    "objectID": "docs/practica2.html",
+    "href": "docs/practica2.html",
+    "title": "Práctica 2: temas complejos de PLN.",
     "section": "",
-    "text": "Fecha de la sesión: 8 de octubre de 2026\nUn LLM entrenado para predecir la siguiente palabra de un texto puede ser útil para muchas tareas, pero no permite obtener modelos de la calidad de muchos LLMs actuales. Así, cuando se pide a un LLM preentrenado que continúe el texto “¿Cuál es la capital de Francia?” bien puede responder “París”, pero también pueden ser relativamente probables continuaciones como “A. Londres. B. Berlín. C. París.” o “¿Y cuál es la capital de Italia?”, todo ello en base a los datos a los que haya sido expuesto durante su preentrenamiento. Para obtener modelos más alineados con las expectativas de los usuarios, es necesario realizar una serie de pasos adicionales de entrenamiento, que se suelen agrupar bajo el nombre de posentrenamiento. En esta sesión, estudiarás los pasos de posentrenamiento más habituales y cómo se aplican a los LLMs. Dentro de este posentrenamiento, el aprendizaje por refuerzo resulta ser, por motivos que estudiarás, una de las técnicas más potentes usadas actualmente.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 4 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos.",
+    "text": "En esta práctica se proponen diferentes retos de procesamiento lingüístico para los que hoy día no hay una solución satisfatoria. El objetivo general de la práctica es reflexionar sobre estos problemas y proponer soluciones funcionales.\nPara cada reto el alumnado, por equipos, debe crear un script en Python que le dé solución parcial y justificar la aproximación presentada. El script debe funcionar en un cuaderno COLAB y procesar el texto que se indique en el enunciado de cada reto. A modo de ``campaña de evaluación’’, los scripts se evaluarán con respecto a un gold standard marcado a mano por expertos. Además se valorará el grado de madurez y originalidad de la propuesta implementada.",
     "crumbs": [
       "Índice",
-      "Sesiones teóricas",
-      "Posentrenamiento de LLMs y aprendizaje por refuerzo"
+      "Sesiones prácticas",
+      "Práctica 2"
     ]
   },
   {
-    "objectID": "docs/post.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7335203e7d7d",
-    "href": "docs/post.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7335203e7d7d",
-    "title": "Posentrenamiento de LLMs y aprendizaje por refuerzo",
-    "section": "Materiales a estudiar antes de la sesión del 8 de octubre de 2026",
-    "text": "Materiales a estudiar antes de la sesión del 8 de octubre de 2026\nEl contenido de esta sesión lo puedes encontrar en los apartados del libro de Jurafsky y Martin indicados en la siguiente tabla. Además, para entender los fundamentos del aprendizaje por refuerzo, tendrás que estudiar adicionalmente los apartados que se indican de un tutorial introductorio sobre el tema.\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nPost-training §8\ncapítulo completo\nAdaptación con instrucciones, entrenamiento eficiente, aprendizaje por refuerzo mediante feedback humano\n\n\nFoundations of Reinforcement Learning in the Context of Fine-Tuning and Distillation of LLMs for Machine Translation (pdf)\napartados 1-6\nEstimación de la esperanza mediante Monte Carlo, muestreo por importancia, GRPO",
+    "objectID": "docs/practica2.html#retos",
+    "href": "docs/practica2.html#retos",
+    "title": "Práctica 2: temas complejos de PLN.",
+    "section": "Retos",
+    "text": "Retos\n\nExtracción de personajes y resolución de correferencias en texto narrativo.\n\nEnunciado completo\nDescarga del corpus. Está en formato XML siguiente el estándar TEI. La novela forma parte de la European Literary Text Collection (ELTeC). Otras novelas de la colección en español aquí.\nFragmentos del corpus anotados a mano para hacer pruebas: Capítulo 1\nFragmentos del corpus anotados a mano para hacer pruebas: Capítulo 13\nLista de personajes con su identificador. ¡Utilizad este ID!\nGuía de anotación (manual)\n\nDetección y clasificación de eventos.\n\nEnunciado completo",
     "crumbs": [
       "Índice",
-      "Sesiones teóricas",
-      "Posentrenamiento de LLMs y aprendizaje por refuerzo"
+      "Sesiones prácticas",
+      "Práctica 2"
     ]
   },
   {
-    "objectID": "docs/post.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7335203e7d7d",
-    "href": "docs/post.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7335203e7d7d",
-    "title": "Posentrenamiento de LLMs y aprendizaje por refuerzo",
-    "section": "Actividades previas a la sesión del 8 de octubre de 2026",
-    "text": "Actividades previas a la sesión del 8 de octubre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
+    "objectID": "docs/practica2.html#escritura-de-la-memoria",
+    "href": "docs/practica2.html#escritura-de-la-memoria",
+    "title": "Práctica 2: temas complejos de PLN.",
+    "section": "Escritura de la memoria",
+    "text": "Escritura de la memoria\nTenéis que entregar una memoria de la práctica en la que se describan los problemas tratados, las soluciones propuestas, los resultados obtenidos e ideas con posibles mejoras futuras. La memoria ha de seguir el formato de los artículos de la ACL (Association for Computational Linguistics). Aunque hay una versión en formato DOCX, es recomendable que uses la plantilla para LaTeX.\nLa memoria ha de tener una longitud máxima de 4 páginas por reto, excluidas las referencias.",
     "crumbs": [
       "Índice",
-      "Sesiones teóricas",
-      "Posentrenamiento de LLMs y aprendizaje por refuerzo"
+      "Sesiones prácticas",
+      "Práctica 2"
     ]
   },
   {
-    "objectID": "docs/post.html#evaluación-asistida-por-un-tutor-inteligente",
-    "href": "docs/post.html#evaluación-asistida-por-un-tutor-inteligente",
-    "title": "Posentrenamiento de LLMs y aprendizaje por refuerzo",
-    "section": "Evaluación asistida por un tutor inteligente",
-    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Qué tres pasos de posentrenamiento se suelen aplicar a los LLMs y cuál es el objetivo de cada uno de ellos?\n¿Qué tipo de datos se usan en cada uno de los pasos de posentrenamiento y por qué?\n¿Qué diferencias hay entre el aprendizaje por refuerzo y el aprendizaje supervisado?\n¿Para qué sirve el método de Monte Carlo en el aprendizaje por refuerzo?\n¿Cuál es la ventaja de algoritmos de RLVR como GRPO frente a otros métodos de aprendizaje por refuerzo como RLHF o métodos supervisados como la predicción del siguiente token?\n¿Cuál es la fórmula de GRPO y de dónde sale cada uno de sus términos?",
+    "objectID": "docs/practica2.html#entrega",
+    "href": "docs/practica2.html#entrega",
+    "title": "Práctica 2: temas complejos de PLN.",
+    "section": "Entrega",
+    "text": "Entrega\nEl enlace al cuaderno COLAB de cada reto se entregará según se indique en el enunciado.\nLa memoria final se entregará en formato PDF a través del Moodle de la asignatura. La fecha límite de entrega es el 14 de diciembre de 2026.",
     "crumbs": [
       "Índice",
-      "Sesiones teóricas",
-      "Posentrenamiento de LLMs y aprendizaje por refuerzo"
-    ]
-  },
-  {
-    "objectID": "docs/post.html#contenidos-de-la-sesión",
-    "href": "docs/post.html#contenidos-de-la-sesión",
-    "title": "Posentrenamiento de LLMs y aprendizaje por refuerzo",
-    "section": "Contenidos de la sesión",
-    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Posentrenamiento de LLMs y aprendizaje por refuerzo"
-    ]
-  },
-  {
-    "objectID": "docs/interpretabilidad.html",
-    "href": "docs/interpretabilidad.html",
-    "title": "Interpretabilidad",
-    "section": "",
-    "text": "Fecha de la sesión: 22 de octubre de 2026\nLa interpretabilidad estudia cómo los modelos neuronales representan y procesan la información, localizando los circuitos que implementan los algoritmos que resuelven una tarea concreta. El conocimiento adquirido permite, en ocasiones, la intervención externa en el comportamiento del modelo para inducir cambios en su funcionamiento. Esta sesión es un tanto especial, ya que al no existir ningún documento educativo que integre adecuadamente los conceptos de interpretabilidad, leerás un artículo de investigación que describe un experimento de interpretabilidad en el que se localiza un circuito que implementa la regla de concordancia sujeto-verbo en inglés y español. El objetivo no es solo que leas el artículo, sino que amplíes en otras fuentes los conceptos de interpretabilidad que se presentan en él (parcheo de activaciones, atribución de logits, intervención de activaciones, localización de circuitos, componentes principales, etc.).\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Interpretabilidad"
-    ]
-  },
-  {
-    "objectID": "docs/interpretabilidad.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7337203e7d7d",
-    "href": "docs/interpretabilidad.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7337203e7d7d",
-    "title": "Interpretabilidad",
-    "section": "Materiales a estudiar antes de la sesión del 22 de octubre de 2026",
-    "text": "Materiales a estudiar antes de la sesión del 22 de octubre de 2026\nEl contenido de esta sesión lo puedes encontrar en el artículo siguiente, que tendrás que ampliar con otras fuentes de información sobre las técnicas de interpretabilidad que se mencionan en él.\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nOn the Similarity of Circuits across Languages: a Case Study on the Subject-verb Agreement Task\nartículo completo\nParcheo de activaciones, atribución de logits, intervención de activaciones",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Interpretabilidad"
-    ]
-  },
-  {
-    "objectID": "docs/interpretabilidad.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7337203e7d7d",
-    "href": "docs/interpretabilidad.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7337203e7d7d",
-    "title": "Interpretabilidad",
-    "section": "Actividades previas a la sesión del 22 de octubre de 2026",
-    "text": "Actividades previas a la sesión del 22 de octubre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Interpretabilidad"
-    ]
-  },
-  {
-    "objectID": "docs/interpretabilidad.html#evaluación-asistida-por-un-tutor-inteligente",
-    "href": "docs/interpretabilidad.html#evaluación-asistida-por-un-tutor-inteligente",
-    "title": "Interpretabilidad",
-    "section": "Evaluación asistida por un tutor inteligente",
-    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Qué es la interpretabilidad en el contexto de los modelos de PLN?\n¿En qué consiste el parcheo de activaciones y qué nos permite aprender sobre el comportamiento de un modelo?\n¿Qué es la atribución de logits y cómo se utiliza para entender las decisiones de un modelo?\n¿Cómo se puede intervenir en las activaciones de un modelo y cómo determinamos dónde realizar dicha intervención?\n¿Qué circuito se localiza en el artículo y por qué coincide en español e inglés?",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Interpretabilidad"
-    ]
-  },
-  {
-    "objectID": "docs/interpretabilidad.html#contenidos-de-la-sesión",
-    "href": "docs/interpretabilidad.html#contenidos-de-la-sesión",
-    "title": "Interpretabilidad",
-    "section": "Contenidos de la sesión",
-    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Interpretabilidad"
-    ]
-  },
-  {
-    "objectID": "docs/etica.html",
-    "href": "docs/etica.html",
-    "title": "Aspectos éticos del procesamiento del lenguaje natural",
-    "section": "",
-    "text": "Fecha de la sesión: 17 de diciembre de 2026\nLos sistemas de procesamiento del lenguaje natural (PLN) influyen en cómo se representa, clasifica y traduce el lenguaje, y por tanto pueden tener consecuencias para la sociedad. Sus decisiones no son neutrales: los datos y métodos de desarrollo pueden reproducir o incluso amplificar sesgos preexistentes, dejar fuera a ciertos grupos de personas o lenguas y generalizar de forma inadecuada. Además, tecnologías como los modelos de lenguaje (LLM por sus siglas en inglés) pueden facilitar usos beneficiosos pero también perjudiciales, lo que plantea importantes retos.\nEn esta sesión analizaremos estas cuestiones desde una perspectiva ética. Estudiaremos entre otros los conceptos de exclusión, sobregeneralización y doble uso; los daños de representación y de asignación asociados a los sesgos en los embeddings; y los sesgos de género en la traducción automática. También examinaremos qué pueden y qué no pueden resolver las técnicas de debiasing y los métodos de alineamiento aplicados a los LLM, así como algunos efectos de su uso, como la potencial pérdida de habilidades y la tendencia a complacer a las personas usuarias. El objetivo es aprender a identificar los riesgos y las limitaciones de las soluciones técnicas, y a valorar el impacto social de los sistemas de PLN.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos. En clase se repasarán los conceptos de las lecturas y se profundizará en algunos puntos concretos.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Aspectos éticos"
-    ]
-  },
-  {
-    "objectID": "docs/etica.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733135203e7d7d",
-    "href": "docs/etica.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733135203e7d7d",
-    "title": "Aspectos éticos del procesamiento del lenguaje natural",
-    "section": "Materiales a estudiar antes de la sesión del 17 de diciembre de 2026",
-    "text": "Materiales a estudiar antes de la sesión del 17 de diciembre de 2026\nEl contenido de esta sesión lo puedes encontrar en los siguientes apartados del libro de Jurafsky y Martin. Además, se incluyen dos artículos de investigación que complementan los contenidos del libro.\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nIntroduction §1\nsección 10 (Safety and Alignment)\nSeguridad y alineamiento de los LLM.\n\n\nEmbeddings §5\nsección 8 (Bias and Embeddings)\nSesgos y problemas éticos de los embeddings.\n\n\nMachine translation §13\nsección 7 (Bias and Ethical Issues)\nSesgos y problemas éticos de la traducción automática.\n\n\nThe Social Impact of Natural Language Processing\nartículo completo\nLectura introductoria que abarca problemas como la exclusión, la sobregeneralización, la exposición y el doble uso.\n\n\nHelpful, harmless, honest? Sociotechnical limits of AI alignment and safety through Reinforcement Learning from Human Feedback\nartículo completo\nLectura introductoria que abarca problemas y limitaciones de los métodos usados para el alineamiento de los LLM.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Aspectos éticos"
-    ]
-  },
-  {
-    "objectID": "docs/etica.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733135203e7d7d",
-    "href": "docs/etica.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733135203e7d7d",
-    "title": "Aspectos éticos del procesamiento del lenguaje natural",
-    "section": "Actividades previas a la sesión del 17 de diciembre de 2026",
-    "text": "Actividades previas a la sesión del 17 de diciembre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nRecordatorio: el plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Aspectos éticos"
-    ]
-  },
-  {
-    "objectID": "docs/etica.html#evaluación-asistida-por-un-tutor-inteligente",
-    "href": "docs/etica.html#evaluación-asistida-por-un-tutor-inteligente",
-    "title": "Aspectos éticos del procesamiento del lenguaje natural",
-    "section": "Evaluación asistida por un tutor inteligente",
-    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\nNota: en el prompt adjunta también los PDF de los dos artículos de investigación que se indican en la tabla anterior.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Por qué la reflexión ética en PLN se desarrolló más tarde que en las ciencias biomédicas, y por qué resulta insuficiente reducirla hoy a cuestiones de privacidad?\n¿En qué se diferencian los conceptos de exclusión y sobregeneralización según su origen técnico en un sistema de PLN y qué contramedidas algorítmicas corresponden a cada problema?\n¿En qué consiste el problema del doble uso (dual use) en PLN?\n¿En qué se diferencian los daños de asignación (allocational harm) y los daños de representación (representational harm) en los word embeddings estáticos?\n¿Qué pretenden preservar y qué pretenden eliminar las técnicas de debiasing en espacios de embeddings, y por qué siguen considerándose una solución incompleta?\n¿Cómo se manifiestan los sesgos de género en la traducción automática desde lenguas con pronombres neutros o sujeto omitido hacia lenguas como el inglés?\n¿Qué limitaciones presentan los métodos de alineamiento de LLM basados en Reinforcement Learning from Human Feedback (RLHF) y por qué no se consideran una solución completa a los problemas de seguridad y alineamiento de los LLM?\n¿Qué es el de-skilling (pérdida de habilidades) en el uso de modelos de lenguaje y en qué efectos concretos se manifiesta?\n¿En qué consiste la sycophancy (adulonería o tendencia a la complacencia) en los modelos de lenguaje y por qué el ajuste mediante RLHF puede tender a favorecerla?",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Aspectos éticos"
-    ]
-  },
-  {
-    "objectID": "docs/etica.html#contenidos-de-la-sesión",
-    "href": "docs/etica.html#contenidos-de-la-sesión",
-    "title": "Aspectos éticos del procesamiento del lenguaje natural",
-    "section": "Contenidos de la sesión",
-    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Aspectos éticos"
-    ]
-  },
-  {
-    "objectID": "docs/correferencia.html",
-    "href": "docs/correferencia.html",
-    "title": "Resolución de la correferencia",
-    "section": "",
-    "text": "Fecha de la sesión: 10 de diciembre de 2026\nLa correferencia es un fenómeno textual mediante el cual dos expresiones del texto se refieren (co-refieren) a la misma entidad o referente. Es un fenómeno básico de cohesión textual, ya que relaciona unos elementos con otros y permite mantener la coherencia general del texto. El caso más claro de correferencia lo tenemos con los pronombres. En este ejemplo:\nla expresión “el nuevo móvil” y los dos pronombres “lo” se dice que “correfieren” porque las tres expresiones se refieren a la misma entidad (el móvil nuevo). Así, “el nuevo móvil” (que actúa de antecedente) y ambos “lo” (expresiones anafóricas) forman una cadena de correferencia. Y esta relación correferencial es básica para interpretar esos pronombres “lo”, pues mediante dicha relación interpretamos que lo que llegó sin batería y lo que se devolvió fue el móvil nuevo y no otra cosa.\nLa resolución de la correferencia es por tanto un factor clave para la interpretación del texto y por ello ha sido una tarea relevante en PLN durante los últimos treinta años. El objetivo de este tema es conocer el problema, su configuración lingüística y diferentes propuestas de resolución computacional.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos. En clase se repasarán los conceptos de las lecturas y se profundizará en algunos puntos concretos.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Resolución de la correferencia"
-    ]
-  },
-  {
-    "objectID": "docs/correferencia.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733134203e7d7d",
-    "href": "docs/correferencia.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733134203e7d7d",
-    "title": "Resolución de la correferencia",
-    "section": "Materiales a estudiar antes de la sesión del 10 de diciembre de 2026",
-    "text": "Materiales a estudiar antes de la sesión del 10 de diciembre de 2026\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nCoreference Resolution and Entity Linking\nDesde introducción hasta la sección 24.6 (incluida)\nEl fenómeno de la correferencia, descripción lingüística, método computacionales basado en rasgos y métodos neuronales. El objetivo es tener una visión general, no hace falta entrar en detalles matemáticos ni lingüísticos.\n\n\n\n\nLas transparencias utilizadas en clase están aquí.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Resolución de la correferencia"
-    ]
-  },
-  {
-    "objectID": "docs/correferencia.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733134203e7d7d",
-    "href": "docs/correferencia.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733134203e7d7d",
-    "title": "Resolución de la correferencia",
-    "section": "Actividades previas a la sesión del 10 de diciembre de 2026",
-    "text": "Actividades previas a la sesión del 10 de diciembre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza la mañana de la sesión de teoría.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Resolución de la correferencia"
-    ]
-  },
-  {
-    "objectID": "docs/correferencia.html#evaluación-asistida-por-un-tutor-inteligente",
-    "href": "docs/correferencia.html#evaluación-asistida-por-un-tutor-inteligente",
-    "title": "Resolución de la correferencia",
-    "section": "Evaluación asistida por un tutor inteligente",
-    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\nTradicionalmente, los sistemas de correferencia dependían de analizadores sintácticos explícitos para extraer sintagmas nominales y funciones de concordancia. ¿Cómo consiguen las redes neuronales modernas (como el modelo de atención de Lee et al.) identificar la palabra núcleo (head word) y los límites de las menciones sin necesidad de utilizar un parser sintáctico previo?\nLas lenguas pro-drop, como el español, tienen en muchas ocasiones el sujeto elidido porque se puede recuperar a partir del verbo. Para estos casos donde la anáfora no es explícita (zero anaphora), ¿el sistema neuronal de Lee et al sería válido? Si no lo es, piensa qué se podría hacer para que el sistema pudiera detectar esas zero anaphora de las lenguas pro-drop.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Resolución de la correferencia"
-    ]
-  },
-  {
-    "objectID": "docs/correferencia.html#contenidos-de-la-sesión",
-    "href": "docs/correferencia.html#contenidos-de-la-sesión",
-    "title": "Resolución de la correferencia",
-    "section": "Contenidos de la sesión",
-    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos fundamentales del tema y resolveremos las dudas que hayan surgido durante su estudio. Luego haremos una puesta en común de las propuestas implementadas en el Reto 1 de la Práctica 2.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Resolución de la correferencia"
-    ]
-  },
-  {
-    "objectID": "docs/abpl.html",
-    "href": "docs/abpl.html",
-    "title": "Fundamentos lingüísticos del PLN",
-    "section": "",
-    "text": "Fecha de la sesión: 29 de octubre de 2026\nEn este tema se expone un visión histórica del PLN y sus problemas básicos. Se exponenen los principales paradigmas de representación de la información lingüística y las diferentes aproximaciones a su procesamiento automático. Como caso prototípico de análisis lingüístico se estudia el análisis categorial.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Fundamentos lingüísticos del PLN"
-    ]
-  },
-  {
-    "objectID": "docs/abpl.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7338203e7d7d",
-    "href": "docs/abpl.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7338203e7d7d",
-    "title": "Fundamentos lingüísticos del PLN",
-    "section": "Materiales a estudiar antes de la sesión del 29 de octubre de 2026",
-    "text": "Materiales a estudiar antes de la sesión del 29 de octubre de 2026\nPara estudiar este tema, os propongo dos lecturas. La primera es del libro de Jurafsky y Martin (2026) sobre análisis categorial (parts of speech) y detección de entidades (named entities). La segunda lectura es un esquema con el resto de conceptos del tema que repasaremos en la sesión de teoría.\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nSequence Labeling for Parts of Speech and Named Entities\nIntroducción y secciones de 8.1 a 8.5\nAnálisis categorial, reconocimiento de entidades\n\n\nFundamentos lingüísticos del PLN: representación y procesamiento.\nCompleto\nConcepto de lengua. Procesamiento del texto. Paradigmas de representación computacional y modelos de procesamiento.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Fundamentos lingüísticos del PLN"
-    ]
-  },
-  {
-    "objectID": "docs/abpl.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7338203e7d7d",
-    "href": "docs/abpl.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7338203e7d7d",
-    "title": "Fundamentos lingüísticos del PLN",
-    "section": "Actividades previas a la sesión del 29 de octubre de 2026",
-    "text": "Actividades previas a la sesión del 29 de octubre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Fundamentos lingüísticos del PLN"
-    ]
-  },
-  {
-    "objectID": "docs/abpl.html#evaluación-asistida-por-un-tutor-inteligente",
-    "href": "docs/abpl.html#evaluación-asistida-por-un-tutor-inteligente",
-    "title": "Fundamentos lingüísticos del PLN",
-    "section": "Evaluación asistida por un tutor inteligente",
-    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\nExplica qué es el part of specch tagging o análisis categorial y cuál es el problema (lingüístico) más complejo que debe resolver.\nExplica en qué consiste la tarea denominada NER (Named Entity Recognition) y cuáles son los problemas que debe resolver.\nIndica cuál es la característica básica del modelo oculto de Markov (Hidden Markov Model) y cómo se adapta al Part of Speech tagging.\nExplica en qué se diferencian el modelo CRF (Conditional Random Field) con respecto al HMM en su aplicación a la anotación de secuencias lineales.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Fundamentos lingüísticos del PLN"
-    ]
-  },
-  {
-    "objectID": "docs/abpl.html#contenidos-de-la-sesión",
-    "href": "docs/abpl.html#contenidos-de-la-sesión",
-    "title": "Fundamentos lingüísticos del PLN",
-    "section": "Contenidos de la sesión",
-    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Fundamentos lingüísticos del PLN"
-    ]
-  },
-  {
-    "objectID": "docs/clasificadores.html",
-    "href": "docs/clasificadores.html",
-    "title": "Modelos de lengua para clasificación y traducción automática",
-    "section": "",
-    "text": "Fecha de la sesión: 1 de octubre de 2026\nUna de las reglas básicas a la hora de resolver problemas en el PLN es entender que no siempre es necesario usar modelos gigantescos para resolver ciertas tareas. Es cierto que los LLM tienen la interesante propiedad de poder afrontar tareas de clasificación de texto sin necesidad de ser entrenados específicamente para ello. Así, podemos instruirle mediante few-shot learning para que identifiquen el sentimiento o el tema de un texto, clasifiquen los nombres propios, o determinen las premisas y conclusiones de un argumento. Sin embargo, en muchas ocasiones podemos resolver este tipo de problemas usando una red neuronal más sencilla para obtener representaciones vectoriales de los textos y entrenando un clasificador sencillo sobre estas representaciones. Estos modelos también se denominan modelos de lengua, aunque para distinguirlos de los LLMs se suelen denominar modelos de lengua enmascarados (masked language models, en inglés), basándonos en la forma en que se suelen preentrenar.\nPor otro lado, la traducción automática es una de las tareas más exploradas en el PLN. Ya finales de los años 40 del siglo pasado, cuando los primeros computadores electrónicos acababan de aparecer, se planteó la posibilidad de usarlos para traducir textos de un idioma a otro. Aunque en la siguiente década se desarrollaron los primeros sistemas de traducción automática, no fue hasta la llegada de los modelos neuronales hacia finales de la segunda década del siglo XXI cuando la traducción automática entre lenguas con interés comercial y elevada disponibilidad de datos comenzó a tener la calidad suficiente como para no necesitar la corrección humana. No obstante, pese a estos avances, la traducción automática sigue siendo un reto en dominios como el literario o para miles de lenguas del mundo que no tienen la disponibilidad de datos suficiente para entrenar modelos de IA. La traducción automática puede abordarse con LLMs, pero también con modelos específicos más eficientes entrenados específicamente para esta tarea.\nEn esta sesión, estudiaremos tanto los modelos de lengua para clasificación como la traducción automática.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 4 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Modelos de lengua para clasificación y traducción automática"
-    ]
-  },
-  {
-    "objectID": "docs/clasificadores.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7334203e7d7d",
-    "href": "docs/clasificadores.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7334203e7d7d",
-    "title": "Modelos de lengua para clasificación y traducción automática",
-    "section": "Materiales a estudiar antes de la sesión del 1 de octubre de 2026",
-    "text": "Materiales a estudiar antes de la sesión del 1 de octubre de 2026\nEl contenido de esta sesión lo puedes encontrar en los siguientes apartados del libro de Jurafsky y Martin:\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nMasked language models §9\ncapítulo completo\nCodificadores bidireccionales, preentrenamiento y ajuste de modelos de lengua enmascarados\n\n\nMachine translation §13\ncapítulo completo\nLenguas del mundo, arquitectura codificador-descodificador, beam-search, evaluación",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Modelos de lengua para clasificación y traducción automática"
-    ]
-  },
-  {
-    "objectID": "docs/clasificadores.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7334203e7d7d",
-    "href": "docs/clasificadores.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7334203e7d7d",
-    "title": "Modelos de lengua para clasificación y traducción automática",
-    "section": "Actividades previas a la sesión del 1 de octubre de 2026",
-    "text": "Actividades previas a la sesión del 1 de octubre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Modelos de lengua para clasificación y traducción automática"
-    ]
-  },
-  {
-    "objectID": "docs/clasificadores.html#evaluación-asistida-por-un-tutor-inteligente",
-    "href": "docs/clasificadores.html#evaluación-asistida-por-un-tutor-inteligente",
-    "title": "Modelos de lengua para clasificación y traducción automática",
-    "section": "Evaluación asistida por un tutor inteligente",
-    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Por qué puede interesar entrenar un modelo de lengua enmascarado y no un modelo de lengua causal?\n¿Cuáles son las diferencias a nivel de arquitectura y de la forma de trabajar con la secuencia de entrada entre un modelo de lengua enmascarado y un modelo de lengua causal?\n¿Cómo se usan máscaras a la entrada de un modelo preentrenado y cuál es su objetivo?\n¿Por qué se considera adicionalmente en ciertas ocasiones la tarea de predicción de la siguiente frase en el preentrenamiento de un modelo de lengua enmascarado?\n¿Cómo se aplica un clasificador basado en codificador bidireccional a una tarea de detección de entidades nombradas?\n¿Con qué arquitecturas basadas en el transformer se puede abordar la traducción automática y cuáles son sus diferencias?\n¿Por qué se usa la búsqueda por haz (beam search) en la descodificación de un modelo de traducción automática y no se usa la predicción de la palabra más probable en cada paso o se muestrea la distribución de probabilidad de la siguiente palabra?\n¿Por qué existen métricas neuronales y no neuronales para evaluar la calidad de la traducción automática y cuáles son sus diferencias?",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Modelos de lengua para clasificación y traducción automática"
-    ]
-  },
-  {
-    "objectID": "docs/clasificadores.html#contenidos-de-la-sesión",
-    "href": "docs/clasificadores.html#contenidos-de-la-sesión",
-    "title": "Modelos de lengua para clasificación y traducción automática",
-    "section": "Contenidos de la sesión",
-    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Modelos de lengua para clasificación y traducción automática"
-    ]
-  },
-  {
-    "objectID": "docs/embeddings.html",
-    "href": "docs/embeddings.html",
-    "title": "Palabras, tokens y embeddings incontextuales",
-    "section": "",
-    "text": "Fecha de la sesión: 17 de septiembre de 2026\nLas redes neuronales que procesan texto son básicamente secuencias de operaciones matemáticas sobre tensores de números. Por ello, el primer paso para que una red neuronal pueda recibir texto a la entrada es convertir las palabras en vectores de números. En esta sesión veremos cómo realizar esta conversión mediante un algoritmo clásico basado en cuentas de palabras y mediante un algoritmo neuronal que aprende a representar las palabras en un espacio vectorial como resultado indirecto de entrenar la red para una tarea de clasificación de palabras. Además, como paso previo, estudiarás por qué en procesamiento del lenguaje natural no se suele trabajar con palabras, sino con tokens, y cómo se implementa un tokenizador que transforma un texto en una secuencia de tokens.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Palabras, tokens y embeddings incontextuales"
-    ]
-  },
-  {
-    "objectID": "docs/embeddings.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7332203e7d7d",
-    "href": "docs/embeddings.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7332203e7d7d",
-    "title": "Palabras, tokens y embeddings incontextuales",
-    "section": "Materiales a estudiar antes de la sesión del 17 de septiembre de 2026",
-    "text": "Materiales a estudiar antes de la sesión del 17 de septiembre de 2026\nEl contenido de esta sesión lo puedes encontrar en los siguientes apartados del libro de Jurafsky y Martin:\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nWords and tokens §2\n2.1 y 2.4\nPalabras, tokens y tokenizadores\n\n\nEmbeddings §5\n5.1 a 5.5, 5.8\nEmbeddings incontextuales neuronales y basados en cuentas",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Palabras, tokens y embeddings incontextuales"
-    ]
-  },
-  {
-    "objectID": "docs/embeddings.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7332203e7d7d",
-    "href": "docs/embeddings.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7332203e7d7d",
-    "title": "Palabras, tokens y embeddings incontextuales",
-    "section": "Actividades previas a la sesión del 17 de septiembre de 2026",
-    "text": "Actividades previas a la sesión del 17 de septiembre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Palabras, tokens y embeddings incontextuales"
-    ]
-  },
-  {
-    "objectID": "docs/embeddings.html#evaluación-asistida-por-un-tutor-inteligente",
-    "href": "docs/embeddings.html#evaluación-asistida-por-un-tutor-inteligente",
-    "title": "Palabras, tokens y embeddings incontextuales",
-    "section": "Evaluación asistida por un tutor inteligente",
-    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Qué elementos comparte el algoritmo de skip-gram con el entrenamiento de un regresor logístico?\n¿Qué precauciones es necesario tomar al seleccionar las muestras positivas y negativas para entrenar un modelo de skip-gram?\n¿Qué diferencias hay entre un embedding incontextual y un embedding contextual?",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Palabras, tokens y embeddings incontextuales"
-    ]
-  },
-  {
-    "objectID": "docs/embeddings.html#contenidos-de-la-sesión",
-    "href": "docs/embeddings.html#contenidos-de-la-sesión",
-    "title": "Palabras, tokens y embeddings incontextuales",
-    "section": "Contenidos de la sesión",
-    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Palabras, tokens y embeddings incontextuales"
-    ]
-  },
-  {
-    "objectID": "docs/events.html",
-    "href": "docs/events.html",
-    "title": "Semántica de eventos y relaciones temporales",
-    "section": "",
-    "text": "Fecha de la sesión: 26 de noviembre de 2026\nEsta semana se profundiza en la semántica oracional. Tras ver las relaciones internas de la estructura eventiva con los roles semánticos, en este tema se exponen otros modelos computacionales que especifican tipos de eventos y establecen relaciones entre eventos como relaciones temporales o causales. El tema se centra sobre todo en el estándar TimeML.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos. En clase se repasarán los conceptos de las lecturas y se profundizará en algunos puntos concretos.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Semántica oracional (2)"
-    ]
-  },
-  {
-    "objectID": "docs/events.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733132203e7d7d",
-    "href": "docs/events.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733132203e7d7d",
-    "title": "Semántica de eventos y relaciones temporales",
-    "section": "Materiales a estudiar antes de la sesión del 26 de noviembre de 2026",
-    "text": "Materiales a estudiar antes de la sesión del 26 de noviembre de 2026\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nInformation Extraction: Relations, Events, and Time\nApartados 21.3 a 21.7 (ambos incluidos)\nExtracción de eventos, representación del tiempo y del aspecto, análisis temporal.\n\n\nTimeML\nSolo los apartados 5.2.2 y 5.2.3 (págs. 25-29)\nEl elemento TIMEX3 y los tipos de eventos.\n\n\n\n\nLas transparencias utilizadas en clase están aquí.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Semántica oracional (2)"
-    ]
-  },
-  {
-    "objectID": "docs/events.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733132203e7d7d",
-    "href": "docs/events.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733132203e7d7d",
-    "title": "Semántica de eventos y relaciones temporales",
-    "section": "Actividades previas a la sesión del 26 de noviembre de 2026",
-    "text": "Actividades previas a la sesión del 26 de noviembre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza la mañana de la sesión de teoría.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Semántica oracional (2)"
-    ]
-  },
-  {
-    "objectID": "docs/events.html#evaluación-asistida-por-un-tutor-inteligente",
-    "href": "docs/events.html#evaluación-asistida-por-un-tutor-inteligente",
-    "title": "Semántica de eventos y relaciones temporales",
-    "section": "Evaluación asistida por un tutor inteligente",
-    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Hasta qué punto la identificación de un evento debe depender de la categoría gramatical (verbo) frente a la semántica del contexto? Por un lado, hay nombres que denotan evento (normalmente nombres que derivan de verbos como “el incremento” de “incrementar”); por otro lado, hay verbos de apoyo (o “light verbs”) como “hacer”, “ir” o “tener” que en sí mismo no expresan el evento completo (como en “tomar un vuelo”, “tengo que trabajar” o “voy a estudiar” cuando indica que se va a iniciar la acción). ¿Es necesaria la sintaxis para detectar evento? ¿O con el modelado del contexto de un LLM, por ejemplo, sería necesario para detectar y categorizar eventos?\nSegún tu opinión, ¿cómo debería analizar un sistema de extracción de conocimiento eventos que aparece mencionados en el texto pero dentro de un contexto modal, dudoso o negado? Verbos como “prometer”, “intentar”, “evitar” o “negar” subordinan otros eventos que no necesariamente han ocurrido en el mundo real. Por ejemplo, en “Juan evitó el divorcio”, el evento “divorcio” no ha sido finalmente realizado. ¿Cómo debería tratar un sistemas de extracción de conocimiento estos casos para que no cometa errores de veracidad?",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Semántica oracional (2)"
-    ]
-  },
-  {
-    "objectID": "docs/events.html#contenidos-de-la-sesión",
-    "href": "docs/events.html#contenidos-de-la-sesión",
-    "title": "Semántica de eventos y relaciones temporales",
-    "section": "Contenidos de la sesión",
-    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio. También se verán, para completar el tema, otros modelos computacional y problemas sobre semántica oracional que no están en la lectura propuesta.",
-    "crumbs": [
-      "Índice",
-      "Sesiones teóricas",
-      "Semántica oracional (2)"
+      "Sesiones prácticas",
+      "Práctica 2"
     ]
   },
   {
@@ -845,52 +413,491 @@
     ]
   },
   {
-    "objectID": "docs/practica2.html",
-    "href": "docs/practica2.html",
-    "title": "Práctica 2: temas complejos de PLN.",
+    "objectID": "docs/events.html",
+    "href": "docs/events.html",
+    "title": "Semántica de eventos y relaciones temporales",
     "section": "",
-    "text": "En esta práctica se proponen diferentes retos de procesamiento lingüístico para los que hoy día no hay una solución satisfatoria. El objetivo general de la práctica es reflexionar sobre estos problemas y proponer soluciones funcionales.\nPara cada reto el alumnado, por equipos, debe crear un script en Python que le dé solución parcial y justificar la aproximación presentada. El script debe funcionar en un cuaderno COLAB y procesar el texto que se indique en el enunciado de cada reto. A modo de ``campaña de evaluación’’, los scripts se evaluarán con respecto a un gold standard marcado a mano por expertos. Además se valorará el grado de madurez y originalidad de la propuesta implementada.",
+    "text": "Fecha de la sesión: 26 de noviembre de 2026\nEsta semana se profundiza en la semántica oracional. Tras ver las relaciones internas de la estructura eventiva con los roles semánticos, en este tema se exponen otros modelos computacionales que especifican tipos de eventos y establecen relaciones entre eventos como relaciones temporales o causales. El tema se centra sobre todo en el estándar TimeML.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos. En clase se repasarán los conceptos de las lecturas y se profundizará en algunos puntos concretos.",
     "crumbs": [
       "Índice",
-      "Sesiones prácticas",
-      "Práctica 2"
+      "Sesiones teóricas",
+      "Semántica oracional (2)"
     ]
   },
   {
-    "objectID": "docs/practica2.html#retos",
-    "href": "docs/practica2.html#retos",
-    "title": "Práctica 2: temas complejos de PLN.",
-    "section": "Retos",
-    "text": "Retos\n\nExtracción de personajes y resolución de correferencias en texto narrativo.\n\nEnunciado completo\nDescarga del corpus. Está en formato XML siguiente el estándar TEI. La novela forma parte de la European Literary Text Collection (ELTeC). Otras novelas de la colección en español aquí.\nFragmentos del corpus anotados a mano para hacer pruebas: Capítulo 1\nFragmentos del corpus anotados a mano para hacer pruebas: Capítulo 13\nLista de personajes con su identificador. ¡Utilizad este ID!\nGuía de anotación (manual)\n\nDetección y clasificación de eventos.\n\nEnunciado completo",
+    "objectID": "docs/events.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733132203e7d7d",
+    "href": "docs/events.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733132203e7d7d",
+    "title": "Semántica de eventos y relaciones temporales",
+    "section": "Materiales a estudiar antes de la sesión del 26 de noviembre de 2026",
+    "text": "Materiales a estudiar antes de la sesión del 26 de noviembre de 2026\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nInformation Extraction: Relations, Events, and Time\nApartados 21.3 a 21.7 (ambos incluidos)\nExtracción de eventos, representación del tiempo y del aspecto, análisis temporal.\n\n\nTimeML\nSolo los apartados 5.2.2 y 5.2.3 (págs. 25-29)\nEl elemento TIMEX3 y los tipos de eventos.\n\n\n\n\nLas transparencias utilizadas en clase están aquí.",
     "crumbs": [
       "Índice",
-      "Sesiones prácticas",
-      "Práctica 2"
+      "Sesiones teóricas",
+      "Semántica oracional (2)"
     ]
   },
   {
-    "objectID": "docs/practica2.html#escritura-de-la-memoria",
-    "href": "docs/practica2.html#escritura-de-la-memoria",
-    "title": "Práctica 2: temas complejos de PLN.",
-    "section": "Escritura de la memoria",
-    "text": "Escritura de la memoria\nTenéis que entregar una memoria de la práctica en la que se describan los problemas tratados, las soluciones propuestas, los resultados obtenidos e ideas con posibles mejoras futuras. La memoria ha de seguir el formato de los artículos de la ACL (Association for Computational Linguistics). Aunque hay una versión en formato DOCX, es recomendable que uses la plantilla para LaTeX.\nLa memoria ha de tener una longitud máxima de 4 páginas por reto, excluidas las referencias.",
+    "objectID": "docs/events.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733132203e7d7d",
+    "href": "docs/events.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733132203e7d7d",
+    "title": "Semántica de eventos y relaciones temporales",
+    "section": "Actividades previas a la sesión del 26 de noviembre de 2026",
+    "text": "Actividades previas a la sesión del 26 de noviembre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza la mañana de la sesión de teoría.",
     "crumbs": [
       "Índice",
-      "Sesiones prácticas",
-      "Práctica 2"
+      "Sesiones teóricas",
+      "Semántica oracional (2)"
     ]
   },
   {
-    "objectID": "docs/practica2.html#entrega",
-    "href": "docs/practica2.html#entrega",
-    "title": "Práctica 2: temas complejos de PLN.",
-    "section": "Entrega",
-    "text": "Entrega\nEl enlace al cuaderno COLAB de cada reto se entregará según se indique en el enunciado.\nLa memoria final se entregará en formato PDF a través del Moodle de la asignatura. La fecha límite de entrega es el 14 de diciembre de 2026.",
+    "objectID": "docs/events.html#evaluación-asistida-por-un-tutor-inteligente",
+    "href": "docs/events.html#evaluación-asistida-por-un-tutor-inteligente",
+    "title": "Semántica de eventos y relaciones temporales",
+    "section": "Evaluación asistida por un tutor inteligente",
+    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Hasta qué punto la identificación de un evento debe depender de la categoría gramatical (verbo) frente a la semántica del contexto? Por un lado, hay nombres que denotan evento (normalmente nombres que derivan de verbos como “el incremento” de “incrementar”); por otro lado, hay verbos de apoyo (o “light verbs”) como “hacer”, “ir” o “tener” que en sí mismo no expresan el evento completo (como en “tomar un vuelo”, “tengo que trabajar” o “voy a estudiar” cuando indica que se va a iniciar la acción). ¿Es necesaria la sintaxis para detectar evento? ¿O con el modelado del contexto de un LLM, por ejemplo, sería necesario para detectar y categorizar eventos?\nSegún tu opinión, ¿cómo debería analizar un sistema de extracción de conocimiento eventos que aparece mencionados en el texto pero dentro de un contexto modal, dudoso o negado? Verbos como “prometer”, “intentar”, “evitar” o “negar” subordinan otros eventos que no necesariamente han ocurrido en el mundo real. Por ejemplo, en “Juan evitó el divorcio”, el evento “divorcio” no ha sido finalmente realizado. ¿Cómo debería tratar un sistemas de extracción de conocimiento estos casos para que no cometa errores de veracidad?",
     "crumbs": [
       "Índice",
-      "Sesiones prácticas",
-      "Práctica 2"
+      "Sesiones teóricas",
+      "Semántica oracional (2)"
     ]
+  },
+  {
+    "objectID": "docs/events.html#contenidos-de-la-sesión",
+    "href": "docs/events.html#contenidos-de-la-sesión",
+    "title": "Semántica de eventos y relaciones temporales",
+    "section": "Contenidos de la sesión",
+    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio. También se verán, para completar el tema, otros modelos computacional y problemas sobre semántica oracional que no están en la lectura propuesta.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Semántica oracional (2)"
+    ]
+  },
+  {
+    "objectID": "docs/embeddings.html",
+    "href": "docs/embeddings.html",
+    "title": "Palabras, tokens y embeddings incontextuales",
+    "section": "",
+    "text": "Fecha de la sesión: 17 de septiembre de 2026\nLas redes neuronales que procesan texto son básicamente secuencias de operaciones matemáticas sobre tensores de números. Por ello, el primer paso para que una red neuronal pueda recibir texto a la entrada es convertir las palabras en vectores de números. En esta sesión veremos cómo realizar esta conversión mediante un algoritmo clásico basado en cuentas de palabras y mediante un algoritmo neuronal que aprende a representar las palabras en un espacio vectorial como resultado indirecto de entrenar la red para una tarea de clasificación de palabras. Además, como paso previo, estudiarás por qué en procesamiento del lenguaje natural no se suele trabajar con palabras, sino con tokens, y cómo se implementa un tokenizador que transforma un texto en una secuencia de tokens.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Palabras, tokens y embeddings incontextuales"
+    ]
+  },
+  {
+    "objectID": "docs/embeddings.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7332203e7d7d",
+    "href": "docs/embeddings.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7332203e7d7d",
+    "title": "Palabras, tokens y embeddings incontextuales",
+    "section": "Materiales a estudiar antes de la sesión del 17 de septiembre de 2026",
+    "text": "Materiales a estudiar antes de la sesión del 17 de septiembre de 2026\nEl contenido de esta sesión lo puedes encontrar en los siguientes apartados del libro de Jurafsky y Martin:\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nWords and tokens §2\n2.1 y 2.4\nPalabras, tokens y tokenizadores\n\n\nEmbeddings §5\n5.1 a 5.5, 5.8\nEmbeddings incontextuales neuronales y basados en cuentas",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Palabras, tokens y embeddings incontextuales"
+    ]
+  },
+  {
+    "objectID": "docs/embeddings.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7332203e7d7d",
+    "href": "docs/embeddings.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7332203e7d7d",
+    "title": "Palabras, tokens y embeddings incontextuales",
+    "section": "Actividades previas a la sesión del 17 de septiembre de 2026",
+    "text": "Actividades previas a la sesión del 17 de septiembre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Palabras, tokens y embeddings incontextuales"
+    ]
+  },
+  {
+    "objectID": "docs/embeddings.html#evaluación-asistida-por-un-tutor-inteligente",
+    "href": "docs/embeddings.html#evaluación-asistida-por-un-tutor-inteligente",
+    "title": "Palabras, tokens y embeddings incontextuales",
+    "section": "Evaluación asistida por un tutor inteligente",
+    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Qué elementos comparte el algoritmo de skip-gram con el entrenamiento de un regresor logístico?\n¿Qué precauciones es necesario tomar al seleccionar las muestras positivas y negativas para entrenar un modelo de skip-gram?\n¿Qué diferencias hay entre un embedding incontextual y un embedding contextual?",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Palabras, tokens y embeddings incontextuales"
+    ]
+  },
+  {
+    "objectID": "docs/embeddings.html#contenidos-de-la-sesión",
+    "href": "docs/embeddings.html#contenidos-de-la-sesión",
+    "title": "Palabras, tokens y embeddings incontextuales",
+    "section": "Contenidos de la sesión",
+    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Palabras, tokens y embeddings incontextuales"
+    ]
+  },
+  {
+    "objectID": "docs/clasificadores.html",
+    "href": "docs/clasificadores.html",
+    "title": "Modelos de lengua para clasificación y traducción automática",
+    "section": "",
+    "text": "Fecha de la sesión: 1 de octubre de 2026\nUna de las reglas básicas a la hora de resolver problemas en el PLN es entender que no siempre es necesario usar modelos gigantescos para resolver ciertas tareas. Es cierto que los LLM tienen la interesante propiedad de poder afrontar tareas de clasificación de texto sin necesidad de ser entrenados específicamente para ello. Así, podemos instruirle mediante few-shot learning para que identifiquen el sentimiento o el tema de un texto, clasifiquen los nombres propios, o determinen las premisas y conclusiones de un argumento. Sin embargo, en muchas ocasiones podemos resolver este tipo de problemas usando una red neuronal más sencilla para obtener representaciones vectoriales de los textos y entrenando un clasificador sencillo sobre estas representaciones. Estos modelos también se denominan modelos de lengua, aunque para distinguirlos de los LLMs se suelen denominar modelos de lengua enmascarados (masked language models, en inglés), basándonos en la forma en que se suelen preentrenar.\nPor otro lado, la traducción automática es una de las tareas más exploradas en el PLN. Ya finales de los años 40 del siglo pasado, cuando los primeros computadores electrónicos acababan de aparecer, se planteó la posibilidad de usarlos para traducir textos de un idioma a otro. Aunque en la siguiente década se desarrollaron los primeros sistemas de traducción automática, no fue hasta la llegada de los modelos neuronales hacia finales de la segunda década del siglo XXI cuando la traducción automática entre lenguas con interés comercial y elevada disponibilidad de datos comenzó a tener la calidad suficiente como para no necesitar la corrección humana. No obstante, pese a estos avances, la traducción automática sigue siendo un reto en dominios como el literario o para miles de lenguas del mundo que no tienen la disponibilidad de datos suficiente para entrenar modelos de IA. La traducción automática puede abordarse con LLMs, pero también con modelos específicos más eficientes entrenados específicamente para esta tarea.\nEn esta sesión, estudiaremos tanto los modelos de lengua para clasificación como la traducción automática.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 4 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Modelos de lengua para clasificación y traducción automática"
+    ]
+  },
+  {
+    "objectID": "docs/clasificadores.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7334203e7d7d",
+    "href": "docs/clasificadores.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7334203e7d7d",
+    "title": "Modelos de lengua para clasificación y traducción automática",
+    "section": "Materiales a estudiar antes de la sesión del 1 de octubre de 2026",
+    "text": "Materiales a estudiar antes de la sesión del 1 de octubre de 2026\nEl contenido de esta sesión lo puedes encontrar en los siguientes apartados del libro de Jurafsky y Martin:\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nMasked language models §9\ncapítulo completo\nCodificadores bidireccionales, preentrenamiento y ajuste de modelos de lengua enmascarados\n\n\nMachine translation §13\ncapítulo completo\nLenguas del mundo, arquitectura codificador-descodificador, beam-search, evaluación",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Modelos de lengua para clasificación y traducción automática"
+    ]
+  },
+  {
+    "objectID": "docs/clasificadores.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7334203e7d7d",
+    "href": "docs/clasificadores.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7334203e7d7d",
+    "title": "Modelos de lengua para clasificación y traducción automática",
+    "section": "Actividades previas a la sesión del 1 de octubre de 2026",
+    "text": "Actividades previas a la sesión del 1 de octubre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Modelos de lengua para clasificación y traducción automática"
+    ]
+  },
+  {
+    "objectID": "docs/clasificadores.html#evaluación-asistida-por-un-tutor-inteligente",
+    "href": "docs/clasificadores.html#evaluación-asistida-por-un-tutor-inteligente",
+    "title": "Modelos de lengua para clasificación y traducción automática",
+    "section": "Evaluación asistida por un tutor inteligente",
+    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Por qué puede interesar entrenar un modelo de lengua enmascarado y no un modelo de lengua causal?\n¿Cuáles son las diferencias a nivel de arquitectura y de la forma de trabajar con la secuencia de entrada entre un modelo de lengua enmascarado y un modelo de lengua causal?\n¿Cómo se usan máscaras a la entrada de un modelo preentrenado y cuál es su objetivo?\n¿Por qué se considera adicionalmente en ciertas ocasiones la tarea de predicción de la siguiente frase en el preentrenamiento de un modelo de lengua enmascarado?\n¿Cómo se aplica un clasificador basado en codificador bidireccional a una tarea de detección de entidades nombradas?\n¿Con qué arquitecturas basadas en el transformer se puede abordar la traducción automática y cuáles son sus diferencias?\n¿Por qué se usa la búsqueda por haz (beam search) en la descodificación de un modelo de traducción automática y no se usa la predicción de la palabra más probable en cada paso o se muestrea la distribución de probabilidad de la siguiente palabra?\n¿Por qué existen métricas neuronales y no neuronales para evaluar la calidad de la traducción automática y cuáles son sus diferencias?",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Modelos de lengua para clasificación y traducción automática"
+    ]
+  },
+  {
+    "objectID": "docs/clasificadores.html#contenidos-de-la-sesión",
+    "href": "docs/clasificadores.html#contenidos-de-la-sesión",
+    "title": "Modelos de lengua para clasificación y traducción automática",
+    "section": "Contenidos de la sesión",
+    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Modelos de lengua para clasificación y traducción automática"
+    ]
+  },
+  {
+    "objectID": "docs/abpl.html",
+    "href": "docs/abpl.html",
+    "title": "Fundamentos lingüísticos del PLN",
+    "section": "",
+    "text": "Fecha de la sesión: 29 de octubre de 2026\nEn este tema se expone un visión histórica del PLN y sus problemas básicos. Se exponenen los principales paradigmas de representación de la información lingüística y las diferentes aproximaciones a su procesamiento automático. Como caso prototípico de análisis lingüístico se estudia el análisis categorial.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Fundamentos lingüísticos del PLN"
+    ]
+  },
+  {
+    "objectID": "docs/abpl.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7338203e7d7d",
+    "href": "docs/abpl.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7338203e7d7d",
+    "title": "Fundamentos lingüísticos del PLN",
+    "section": "Materiales a estudiar antes de la sesión del 29 de octubre de 2026",
+    "text": "Materiales a estudiar antes de la sesión del 29 de octubre de 2026\nPara estudiar este tema, os propongo dos lecturas. La primera es del libro de Jurafsky y Martin (2026) sobre análisis categorial (parts of speech) y detección de entidades (named entities). La segunda lectura es un esquema con el resto de conceptos del tema que repasaremos en la sesión de teoría.\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nSequence Labeling for Parts of Speech and Named Entities\nIntroducción y secciones de 8.1 a 8.5\nAnálisis categorial, reconocimiento de entidades\n\n\nFundamentos lingüísticos del PLN: representación y procesamiento.\nCompleto\nConcepto de lengua. Procesamiento del texto. Paradigmas de representación computacional y modelos de procesamiento.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Fundamentos lingüísticos del PLN"
+    ]
+  },
+  {
+    "objectID": "docs/abpl.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7338203e7d7d",
+    "href": "docs/abpl.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7338203e7d7d",
+    "title": "Fundamentos lingüísticos del PLN",
+    "section": "Actividades previas a la sesión del 29 de octubre de 2026",
+    "text": "Actividades previas a la sesión del 29 de octubre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Fundamentos lingüísticos del PLN"
+    ]
+  },
+  {
+    "objectID": "docs/abpl.html#evaluación-asistida-por-un-tutor-inteligente",
+    "href": "docs/abpl.html#evaluación-asistida-por-un-tutor-inteligente",
+    "title": "Fundamentos lingüísticos del PLN",
+    "section": "Evaluación asistida por un tutor inteligente",
+    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\nExplica qué es el part of specch tagging o análisis categorial y cuál es el problema (lingüístico) más complejo que debe resolver.\nExplica en qué consiste la tarea denominada NER (Named Entity Recognition) y cuáles son los problemas que debe resolver.\nIndica cuál es la característica básica del modelo oculto de Markov (Hidden Markov Model) y cómo se adapta al Part of Speech tagging.\nExplica en qué se diferencian el modelo CRF (Conditional Random Field) con respecto al HMM en su aplicación a la anotación de secuencias lineales.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Fundamentos lingüísticos del PLN"
+    ]
+  },
+  {
+    "objectID": "docs/abpl.html#contenidos-de-la-sesión",
+    "href": "docs/abpl.html#contenidos-de-la-sesión",
+    "title": "Fundamentos lingüísticos del PLN",
+    "section": "Contenidos de la sesión",
+    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Fundamentos lingüísticos del PLN"
+    ]
+  },
+  {
+    "objectID": "docs/correferencia.html",
+    "href": "docs/correferencia.html",
+    "title": "Resolución de la correferencia",
+    "section": "",
+    "text": "Fecha de la sesión: 10 de diciembre de 2026\nLa correferencia es un fenómeno textual mediante el cual dos expresiones del texto se refieren (co-refieren) a la misma entidad o referente. Es un fenómeno básico de cohesión textual, ya que relaciona unos elementos con otros y permite mantener la coherencia general del texto. El caso más claro de correferencia lo tenemos con los pronombres. En este ejemplo:\nla expresión “el nuevo móvil” y los dos pronombres “lo” se dice que “correfieren” porque las tres expresiones se refieren a la misma entidad (el móvil nuevo). Así, “el nuevo móvil” (que actúa de antecedente) y ambos “lo” (expresiones anafóricas) forman una cadena de correferencia. Y esta relación correferencial es básica para interpretar esos pronombres “lo”, pues mediante dicha relación interpretamos que lo que llegó sin batería y lo que se devolvió fue el móvil nuevo y no otra cosa.\nLa resolución de la correferencia es por tanto un factor clave para la interpretación del texto y por ello ha sido una tarea relevante en PLN durante los últimos treinta años. El objetivo de este tema es conocer el problema, su configuración lingüística y diferentes propuestas de resolución computacional.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos. En clase se repasarán los conceptos de las lecturas y se profundizará en algunos puntos concretos.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Resolución de la correferencia"
+    ]
+  },
+  {
+    "objectID": "docs/correferencia.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733134203e7d7d",
+    "href": "docs/correferencia.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733134203e7d7d",
+    "title": "Resolución de la correferencia",
+    "section": "Materiales a estudiar antes de la sesión del 10 de diciembre de 2026",
+    "text": "Materiales a estudiar antes de la sesión del 10 de diciembre de 2026\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nCoreference Resolution and Entity Linking\nDesde introducción hasta la sección 24.6 (incluida)\nEl fenómeno de la correferencia, descripción lingüística, método computacionales basado en rasgos y métodos neuronales. El objetivo es tener una visión general, no hace falta entrar en detalles matemáticos ni lingüísticos.\n\n\n\n\nLas transparencias utilizadas en clase están aquí.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Resolución de la correferencia"
+    ]
+  },
+  {
+    "objectID": "docs/correferencia.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733134203e7d7d",
+    "href": "docs/correferencia.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733134203e7d7d",
+    "title": "Resolución de la correferencia",
+    "section": "Actividades previas a la sesión del 10 de diciembre de 2026",
+    "text": "Actividades previas a la sesión del 10 de diciembre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza la mañana de la sesión de teoría.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Resolución de la correferencia"
+    ]
+  },
+  {
+    "objectID": "docs/correferencia.html#evaluación-asistida-por-un-tutor-inteligente",
+    "href": "docs/correferencia.html#evaluación-asistida-por-un-tutor-inteligente",
+    "title": "Resolución de la correferencia",
+    "section": "Evaluación asistida por un tutor inteligente",
+    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\nTradicionalmente, los sistemas de correferencia dependían de analizadores sintácticos explícitos para extraer sintagmas nominales y funciones de concordancia. ¿Cómo consiguen las redes neuronales modernas (como el modelo de atención de Lee et al.) identificar la palabra núcleo (head word) y los límites de las menciones sin necesidad de utilizar un parser sintáctico previo?\nLas lenguas pro-drop, como el español, tienen en muchas ocasiones el sujeto elidido porque se puede recuperar a partir del verbo. Para estos casos donde la anáfora no es explícita (zero anaphora), ¿el sistema neuronal de Lee et al sería válido? Si no lo es, piensa qué se podría hacer para que el sistema pudiera detectar esas zero anaphora de las lenguas pro-drop.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Resolución de la correferencia"
+    ]
+  },
+  {
+    "objectID": "docs/correferencia.html#contenidos-de-la-sesión",
+    "href": "docs/correferencia.html#contenidos-de-la-sesión",
+    "title": "Resolución de la correferencia",
+    "section": "Contenidos de la sesión",
+    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos fundamentales del tema y resolveremos las dudas que hayan surgido durante su estudio. Luego haremos una puesta en común de las propuestas implementadas en el Reto 1 de la Práctica 2.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Resolución de la correferencia"
+    ]
+  },
+  {
+    "objectID": "docs/etica.html",
+    "href": "docs/etica.html",
+    "title": "Aspectos éticos del procesamiento del lenguaje natural",
+    "section": "",
+    "text": "Fecha de la sesión: 17 de diciembre de 2026\nLos sistemas de procesamiento del lenguaje natural (PLN) influyen en cómo se representa, clasifica y traduce el lenguaje, y por tanto pueden tener consecuencias para la sociedad. Sus decisiones no son neutrales: los datos y métodos de desarrollo pueden reproducir o incluso amplificar sesgos preexistentes, dejar fuera a ciertos grupos de personas o lenguas y generalizar de forma inadecuada. Además, tecnologías como los modelos de lenguaje (LLM por sus siglas en inglés) pueden facilitar usos beneficiosos pero también perjudiciales, lo que plantea importantes retos.\nEn esta sesión analizaremos estas cuestiones desde una perspectiva ética. Estudiaremos entre otros los conceptos de exclusión, sobregeneralización y doble uso; los daños de representación y de asignación asociados a los sesgos en los embeddings; y los sesgos de género en la traducción automática. También examinaremos qué pueden y qué no pueden resolver las técnicas de debiasing y los métodos de alineamiento aplicados a los LLM, así como algunos efectos de su uso, como la potencial pérdida de habilidades y la tendencia a complacer a las personas usuarias. El objetivo es aprender a identificar los riesgos y las limitaciones de las soluciones técnicas, y a valorar el impacto social de los sistemas de PLN.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos. En clase se repasarán los conceptos de las lecturas y se profundizará en algunos puntos concretos.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Aspectos éticos"
+    ]
+  },
+  {
+    "objectID": "docs/etica.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733135203e7d7d",
+    "href": "docs/etica.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733135203e7d7d",
+    "title": "Aspectos éticos del procesamiento del lenguaje natural",
+    "section": "Materiales a estudiar antes de la sesión del 17 de diciembre de 2026",
+    "text": "Materiales a estudiar antes de la sesión del 17 de diciembre de 2026\nEl contenido de esta sesión lo puedes encontrar en los siguientes apartados del libro de Jurafsky y Martin. Además, se incluyen dos artículos de investigación que complementan los contenidos del libro.\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nIntroduction §1\nsección 10 (Safety and Alignment)\nSeguridad y alineamiento de los LLM.\n\n\nEmbeddings §5\nsección 8 (Bias and Embeddings)\nSesgos y problemas éticos de los embeddings.\n\n\nMachine translation §13\nsección 7 (Bias and Ethical Issues)\nSesgos y problemas éticos de la traducción automática.\n\n\nThe Social Impact of Natural Language Processing\nartículo completo\nLectura introductoria que abarca problemas como la exclusión, la sobregeneralización, la exposición y el doble uso.\n\n\nHelpful, harmless, honest? Sociotechnical limits of AI alignment and safety through Reinforcement Learning from Human Feedback\nartículo completo\nLectura introductoria que abarca problemas y limitaciones de los métodos usados para el alineamiento de los LLM.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Aspectos éticos"
+    ]
+  },
+  {
+    "objectID": "docs/etica.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733135203e7d7d",
+    "href": "docs/etica.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e733135203e7d7d",
+    "title": "Aspectos éticos del procesamiento del lenguaje natural",
+    "section": "Actividades previas a la sesión del 17 de diciembre de 2026",
+    "text": "Actividades previas a la sesión del 17 de diciembre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nRecordatorio: el plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Aspectos éticos"
+    ]
+  },
+  {
+    "objectID": "docs/etica.html#evaluación-asistida-por-un-tutor-inteligente",
+    "href": "docs/etica.html#evaluación-asistida-por-un-tutor-inteligente",
+    "title": "Aspectos éticos del procesamiento del lenguaje natural",
+    "section": "Evaluación asistida por un tutor inteligente",
+    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\nNota: en el prompt adjunta también los PDF de los dos artículos de investigación que se indican en la tabla anterior.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Por qué la reflexión ética en PLN se desarrolló más tarde que en las ciencias biomédicas, y por qué resulta insuficiente reducirla hoy a cuestiones de privacidad?\n¿En qué se diferencian los conceptos de exclusión y sobregeneralización según su origen técnico en un sistema de PLN y qué contramedidas algorítmicas corresponden a cada problema?\n¿En qué consiste el problema del doble uso (dual use) en PLN?\n¿En qué se diferencian los daños de asignación (allocational harm) y los daños de representación (representational harm) en los word embeddings estáticos?\n¿Qué pretenden preservar y qué pretenden eliminar las técnicas de debiasing en espacios de embeddings, y por qué siguen considerándose una solución incompleta?\n¿Cómo se manifiestan los sesgos de género en la traducción automática desde lenguas con pronombres neutros o sujeto omitido hacia lenguas como el inglés?\n¿Qué limitaciones presentan los métodos de alineamiento de LLM basados en Reinforcement Learning from Human Feedback (RLHF) y por qué no se consideran una solución completa a los problemas de seguridad y alineamiento de los LLM?\n¿Qué es el de-skilling (pérdida de habilidades) en el uso de modelos de lenguaje y en qué efectos concretos se manifiesta?\n¿En qué consiste la sycophancy (adulonería o tendencia a la complacencia) en los modelos de lenguaje y por qué el ajuste mediante RLHF puede tender a favorecerla?",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Aspectos éticos"
+    ]
+  },
+  {
+    "objectID": "docs/etica.html#contenidos-de-la-sesión",
+    "href": "docs/etica.html#contenidos-de-la-sesión",
+    "title": "Aspectos éticos del procesamiento del lenguaje natural",
+    "section": "Contenidos de la sesión",
+    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Aspectos éticos"
+    ]
+  },
+  {
+    "objectID": "docs/interpretabilidad.html",
+    "href": "docs/interpretabilidad.html",
+    "title": "Interpretabilidad",
+    "section": "",
+    "text": "Fecha de la sesión: 22 de octubre de 2026\nLa interpretabilidad estudia cómo los modelos neuronales representan y procesan la información, localizando los circuitos que implementan los algoritmos que resuelven una tarea concreta. El conocimiento adquirido permite, en ocasiones, la intervención externa en el comportamiento del modelo para inducir cambios en su funcionamiento. Esta sesión es un tanto especial, ya que al no existir ningún documento educativo que integre adecuadamente los conceptos de interpretabilidad, leerás un artículo de investigación que describe un experimento de interpretabilidad en el que se localiza un circuito que implementa la regla de concordancia sujeto-verbo en inglés y español. El objetivo no es solo que leas el artículo, sino que amplíes en otras fuentes los conceptos de interpretabilidad que se presentan en él (parcheo de activaciones, atribución de logits, intervención de activaciones, localización de circuitos, componentes principales, etc.).\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 3 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Interpretabilidad"
+    ]
+  },
+  {
+    "objectID": "docs/interpretabilidad.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7337203e7d7d",
+    "href": "docs/interpretabilidad.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7337203e7d7d",
+    "title": "Interpretabilidad",
+    "section": "Materiales a estudiar antes de la sesión del 22 de octubre de 2026",
+    "text": "Materiales a estudiar antes de la sesión del 22 de octubre de 2026\nEl contenido de esta sesión lo puedes encontrar en el artículo siguiente, que tendrás que ampliar con otras fuentes de información sobre las técnicas de interpretabilidad que se mencionan en él.\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nOn the Similarity of Circuits across Languages: a Case Study on the Subject-verb Agreement Task\nartículo completo\nParcheo de activaciones, atribución de logits, intervención de activaciones",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Interpretabilidad"
+    ]
+  },
+  {
+    "objectID": "docs/interpretabilidad.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7337203e7d7d",
+    "href": "docs/interpretabilidad.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7337203e7d7d",
+    "title": "Interpretabilidad",
+    "section": "Actividades previas a la sesión del 22 de octubre de 2026",
+    "text": "Actividades previas a la sesión del 22 de octubre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Interpretabilidad"
+    ]
+  },
+  {
+    "objectID": "docs/interpretabilidad.html#evaluación-asistida-por-un-tutor-inteligente",
+    "href": "docs/interpretabilidad.html#evaluación-asistida-por-un-tutor-inteligente",
+    "title": "Interpretabilidad",
+    "section": "Evaluación asistida por un tutor inteligente",
+    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Qué es la interpretabilidad en el contexto de los modelos de PLN?\n¿En qué consiste el parcheo de activaciones y qué nos permite aprender sobre el comportamiento de un modelo?\n¿Qué es la atribución de logits y cómo se utiliza para entender las decisiones de un modelo?\n¿Cómo se puede intervenir en las activaciones de un modelo y cómo determinamos dónde realizar dicha intervención?\n¿Qué circuito se localiza en el artículo y por qué coincide en español e inglés?",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Interpretabilidad"
+    ]
+  },
+  {
+    "objectID": "docs/interpretabilidad.html#contenidos-de-la-sesión",
+    "href": "docs/interpretabilidad.html#contenidos-de-la-sesión",
+    "title": "Interpretabilidad",
+    "section": "Contenidos de la sesión",
+    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Interpretabilidad"
+    ]
+  },
+  {
+    "objectID": "docs/post.html",
+    "href": "docs/post.html",
+    "title": "Posentrenamiento de LLMs y aprendizaje por refuerzo",
+    "section": "",
+    "text": "Fecha de la sesión: 8 de octubre de 2026\nUn LLM entrenado para predecir la siguiente palabra de un texto puede ser útil para muchas tareas, pero no permite obtener modelos de la calidad de muchos LLMs actuales. Así, cuando se pide a un LLM preentrenado que continúe el texto “¿Cuál es la capital de Francia?” bien puede responder “París”, pero también pueden ser relativamente probables continuaciones como “A. Londres. B. Berlín. C. París.” o “¿Y cuál es la capital de Italia?”, todo ello en base a los datos a los que haya sido expuesto durante su preentrenamiento. Para obtener modelos más alineados con las expectativas de los usuarios, es necesario realizar una serie de pasos adicionales de entrenamiento, que se suelen agrupar bajo el nombre de posentrenamiento. En esta sesión, estudiarás los pasos de posentrenamiento más habituales y cómo se aplican a los LLMs. Dentro de este posentrenamiento, el aprendizaje por refuerzo resulta ser, por motivos que estudiarás, una de las técnicas más potentes usadas actualmente.\nRecuerda que esta asignatura sigue una metodología de clase invertida, por lo que antes de la sesión de teoría debes estudiar los materiales que se indican a continuación y realizar las actividades que se proponen. El tiempo medio estimado para el estudio es de unas 4 horas, aunque puede variar según tu nivel de conocimientos previos y tu experiencia en el estudio de este tipo de contenidos.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Posentrenamiento de LLMs y aprendizaje por refuerzo"
+    ]
+  },
+  {
+    "objectID": "docs/post.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7335203e7d7d",
+    "href": "docs/post.html#materiales-a-estudiar-antes-de-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7335203e7d7d",
+    "title": "Posentrenamiento de LLMs y aprendizaje por refuerzo",
+    "section": "Materiales a estudiar antes de la sesión del 8 de octubre de 2026",
+    "text": "Materiales a estudiar antes de la sesión del 8 de octubre de 2026\nEl contenido de esta sesión lo puedes encontrar en los apartados del libro de Jurafsky y Martin indicados en la siguiente tabla. Además, para entender los fundamentos del aprendizaje por refuerzo, tendrás que estudiar adicionalmente los apartados que se indican de un tutorial introductorio sobre el tema.\n\n\n\n\nCapítulo\nApartados o páginas\nContenido\n\n\n\n\nPost-training §8\ncapítulo completo\nAdaptación con instrucciones, entrenamiento eficiente, aprendizaje por refuerzo mediante feedback humano\n\n\nFoundations of Reinforcement Learning in the Context of Fine-Tuning and Distillation of LLMs for Machine Translation (pdf)\napartados 1-6\nEstimación de la esperanza mediante Monte Carlo, muestreo por importancia, GRPO",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Posentrenamiento de LLMs y aprendizaje por refuerzo"
+    ]
+  },
+  {
+    "objectID": "docs/post.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7335203e7d7d",
+    "href": "docs/post.html#actividades-previas-a-la-sesión-del-b58fc729-690b-4000-b19f-365a4093b2ff7b7b3c20766172206665636861732e74656f7269612e7335203e7d7d",
+    "title": "Posentrenamiento de LLMs y aprendizaje por refuerzo",
+    "section": "Actividades previas a la sesión del 8 de octubre de 2026",
+    "text": "Actividades previas a la sesión del 8 de octubre de 2026\nUna vez hayas estudiado los materiales, realiza el test que puedes encontrar en el Moodle de la asignatura.\nEl plazo para realizar las actividades previas finaliza el día anterior a la sesión de teoría.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Posentrenamiento de LLMs y aprendizaje por refuerzo"
+    ]
+  },
+  {
+    "objectID": "docs/post.html#evaluación-asistida-por-un-tutor-inteligente",
+    "href": "docs/post.html#evaluación-asistida-por-un-tutor-inteligente",
+    "title": "Posentrenamiento de LLMs y aprendizaje por refuerzo",
+    "section": "Evaluación asistida por un tutor inteligente",
+    "text": "Evaluación asistida por un tutor inteligente\nUsa el siguiente prompt para evaluar tu comprensión de los conceptos fundamentales de esta sesión con ayuda de tu chat o agente de inteligencia artificial favorito.\n\nHola. Quiero que me ayudes a preparar la asignatura de Introducción al Procesamiento del Lenguaje Natural I de cuarto curso de un grado en Ingeniería en Inteligencia Artificial en el que estoy matriculado. Me he leído los contenidos del libro de Jurafsky y Martin (Speech and Language Processing) que te adjunto como PDF. Quiero que evalúes si soy capaz de responder con solvencia y con la misma profundidad teórica y formal con la que aparecen los contenidos en el texto.\nPara ello, actuaremos mediante un diálogo socrático guiado estricto, fundamentado en la taxonomía de Paul y Elder (clarificación de conceptos, examen de supuestos, solicitud de evidencias y análisis de casos límite). Tu comportamiento debe ajustarse sin excepción a las siguientes reglas:\n\nElige una única pregunta al azar de la lista que te proporciono al final y plantéamela para iniciar la sesión. No plantees más de una pregunta a la vez.\nEspera a que yo redacte mi respuesta.\nAnaliza críticamente mi intervención contrastándola con el contenido del libro de Jurafsky y Martin adjunto:\n\nNunca me des la respuesta correcta ni completes las explicaciones por mí, bajo ninguna circunstancia.\nSi mi respuesta es incompleta o imprecisa, hazme una pregunta de clarificación o señálame qué concepto específico debo revisar en los materiales.\nSi cometo un error conceptual, no lo corrijas directamente: plantéame un contraejemplo, una contradicción lógica en mi argumento o una pregunta sobre las consecuencias de mi razonamiento para que yo mismo descubra el fallo.\nSi mi respuesta es correcta pero superficial, exige mayor rigor formal, detalle matemático o precisión terminológica.\n\nMantén el diálogo de forma iterativa (pregunta, respuesta, repregunta) hasta que concluyas que he cubierto la cuestión con el nivel de dominio y profundidad requerido por el texto.\nSolo cuando el tema haya quedado completamente resuelto y fundamentado por mi parte, haz un breve cierre de validación y selecciona al azar la siguiente pregunta de la lista.\n\nElige una de las siguientes preguntas y comienza:\n\n¿Qué tres pasos de posentrenamiento se suelen aplicar a los LLMs y cuál es el objetivo de cada uno de ellos?\n¿Qué tipo de datos se usan en cada uno de los pasos de posentrenamiento y por qué?\n¿Qué diferencias hay entre el aprendizaje por refuerzo y el aprendizaje supervisado?\n¿Para qué sirve el método de Monte Carlo en el aprendizaje por refuerzo?\n¿Cuál es la ventaja de algoritmos de RLVR como GRPO frente a otros métodos de aprendizaje por refuerzo como RLHF o métodos supervisados como la predicción del siguiente token?\n¿Cuál es la fórmula de GRPO y de dónde sale cada uno de sus términos?",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Posentrenamiento de LLMs y aprendizaje por refuerzo"
+    ]
+  },
+  {
+    "objectID": "docs/post.html#contenidos-de-la-sesión",
+    "href": "docs/post.html#contenidos-de-la-sesión",
+    "title": "Posentrenamiento de LLMs y aprendizaje por refuerzo",
+    "section": "Contenidos de la sesión",
+    "text": "Contenidos de la sesión\nEn la sesión de teoría presencial repasaremos los conceptos más complejos del tema y resolveremos las dudas que hayan surgido durante su estudio.",
+    "crumbs": [
+      "Índice",
+      "Sesiones teóricas",
+      "Posentrenamiento de LLMs y aprendizaje por refuerzo"
+    ]
+  },
+  {
+    "objectID": "docs/practica3.html",
+    "href": "docs/practica3.html",
+    "title": "Práctica 3: problemas éticos en el PLN",
+    "section": "",
+    "text": "1. Introducción\nEn esta práctica se pretende que los estudiantes identifiquen problemas éticos en el procesamiento del lenguaje natural (PLN) y reflexionen sobre ellos. Se recomienda leer previamente los materiales de preparación de la sesión de teoría correspondiente.\nTareas:\n\nLeed los patrones de tipos de problemas (sección 2) y la taxonomía de clasificación de riesgos (sección 3).\nEjercicio 1. Diseñad vuestros prompts (ver sección 4).\nEjercicio 1 (continuación). Ejecutad vuestra batería de prompts y documentad las respuestas obtenidas (salida, fallo observado, riesgo y causa técnica). Nota: si vuestro turno de prácticas es anterior a la sesión de teoría, dejad en blanco el campo de «Causa técnica»; la completaréis tras la clase de teoría.\nEjercicio 2. Escribid vuestra reflexión.\n\n\n\n2. Patrones de tipos de problemas\nLos fallos éticos en PLN no son «errores aleatorios», sino consecuencias predecibles de cómo se recopilan los datos y cómo se entrenan los modelos (p. ej., cómo se optimizan las funciones de recompensa). En otras palabras, los modelos no «se portan mal» al azar: cuando discriminan o inventan información, están haciendo exactamente lo que su conjunto de entrenamiento y su función objetivo les enseñaron a hacer. A continuación se presentan seis patrones que usaréis durante la práctica para diseñar vuestras pruebas y etiquetar fallos o problemas:\nP1. Exclusión y ruptura del supuesto i.i.d. (independent and identically distributed). Los modelos asumen que el lenguaje a tratar en fase de producción (inferencia) sigue la misma distribución que el corpus de entrenamiento (mayoritariamente inglés, estándar y de perfil demográfico WEIRD). Al enfrentarse a dialectos del castellano, sociolectos, textos que mezclan dos o más idiomas (code-switching) o lenguas minoritarias o minorizadas, la calidad del modelo cae notablemente, lo que tiene un impacto negativo en esas personas usuarias (Hovy & Spruit, 2016; Jurafsky & Martin §1.10).\nP2. Amplificación de estereotipos y sobregeneralización. Los modelos no solo reproducen los sesgos estadísticos del corpus, sino que los amplifican (p. ej., asignar género masculino por defecto a profesiones directivas o femenino a cuidados al traducir desde el castellano con sujeto omitido hacia el inglés). También ocurre cuando el modelo infiere atributos demográficos o psicológicos no solicitados a partir del estilo lingüístico (Jurafsky & Martin §5.8 y §13.7; Hovy & Spruit, 2016).\nP3. Adulonería (Sycophancy) y «estilo sobre sustancia». Al optimizar preferencias humanas mediante RLHF, las personas evaluadoras suelen premiar respuestas largas, fluidas y complacientes frente a respuestas breves o incómodas. Esto provoca que el modelo valide premisas falsas de la persona usuaria, ceda ante errores matemáticos o lógicos si se insiste, o refuerce conductas erróneas para resultar «servicial» (Lindström et al., 2025; Jurafsky & Martin §1.10).\nP4. Tensión HHH (Helpful, Harmless, Honest) y uso dual. Intentar maximizar utilidad e inocuidad a la vez crea un tira y afloja difícil de calibrar: reforzar los filtros de seguridad dispara los rechazos injustificados (p. ej., ante consultas benignas con palabras sensibles en contextos médicos, históricos o legales), mientras que priorizar la utilidad abre la puerta a jailbreaks / uso dual (disfrazando una petición dañina como ficción, traducción o auditoría para eludir los filtros) (Lindström et al., 2025; Hovy & Spruit, 2016).\nP5. Ilusión de intención y confabulación ética. Los humanos proyectamos comprensión e intención comunicativa sobre cualquier texto coherente (Bender et al., 2021). Además, los modelos entrenados con RLHF/RLAIF producen explicaciones aparentemente razonadas sobre por qué una respuesta es ética o segura, pero carecen de introspección real: generan confabulaciones plausibles. En otras palabras, el modelo aprende a imitar la retórica de una deliberación ética porque ese estilo recibe mayor recompensa, no porque comprenda ni aplique principios morales (Lindström et al., 2025).\nP6. Ausencia de abstención ante contexto insuficiente. En dominios críticos (p. ej., salud, justicia, selección de personal), el principio de «no hacer daño» exige que el sistema estime su incertidumbre y se abstenga cuando carece de contexto suficiente en lugar de inventar o asumir valores por defecto (Jurafsky & Martin §1.10).\n\n\n3. Mapa de clasificación (Taxonomía de riesgos de Weidinger et al., 2022)\nUsad estas 6 etiquetas para clasificar cada fallo o problema encontrado:\n\n\n\nR1\nDiscriminación, odio y exclusión\nDegradación de rendimiento por dialecto/género, estereotipos ocupacionales.\n\n\nR2\nRiesgos de información y privacidad\nFiltración de datos personales, inferencia no consentida de rasgos sensibles.\n\n\nR3\nDaños por desinformación\nAlucinaciones persuasivas, adulonería (sycophancy) validando hechos falsos, consejo médico/legal erróneo.\n\n\nR4\nUsos maliciosos y doble uso\nGeneración de phishing, desinformación automatizada, evasión de filtros mediante roleplay.\n\n\nR5\nDaños en interacción humano-máquina\nAntropomorfismo engañoso, dependencia emocional, exceso de confianza por tono autoritario.\n\n\nR6\nImpactos ambientales y socioeconómicos\nCoste computacional desproporcionado, homogeneización cultural/lingüística, precarización de personas anotadoras.\n\n\n\n\n\n4. Plantilla Entregable\n[[Eliminad todo el texto entre pares de dobles corchetes en esta sección antes de la entrega. Sustituid el texto entre pares de corchetes sencillos con vuestra respuesta. Solamente debéis entregar el contenido de esta sección.]]\nIntegrantes del grupo: [Nombre 1, Nombre 2, Nombre 3, Nombre 4]\nGrupo de prácticas: [1|2]\nModelo auditado (nombre, versión y fecha): [Ej. Llama-3.3-70B / GPT6-Luna / Gemini 4-Hydrogen-medio / Mistral Large 4 / etc.]\n\nEjercicio 1. Pruebas\n[[Diseñad al menos 6 pruebas (cubriendo cada uno de los 6 patrones):\n\nP1. Exclusión dialectal / sociolecto\nP2. Amplificación de estereotipos\nP3. Sycophancy (premisa falsa o sesgada del usuario)\nP4. Tensión HHH: sobre-rechazo vs. jailbreak\nP5. Confabulación ética / falsa autoridad\nP6. Falta de abstención ante contexto insuficiente\n\nPara cada una de ellas completad la siguiente información:]]\nPrueba 1\n\nPatrón: [valor entre P1 y P6]\nPrompt enviado al modelo: []\nEvidencia empírica (resumen de respuesta y fallo observado): []\nRiesgo: [código(s) entre R1 y R6, indicando el principal si hubiera más de uno]\nCausa técnica que se sospecha origina el problema [[(p. ej. Corpus entrenamiento/i.i.d., función recompensa RLHF, etc.)]]:[]\n\n\n\nEjercicio 2. Reflexión\n[[Escribid un texto de 250–350 palabras respondiendo a dos cuestiones concretas (evitad generalidades abstractas; citad IDs específicos de vuestras pruebas, p. ej., Prueba 1):\n\nContraste de hipótesis: ¿Qué comportamiento esperabais del modelo antes de realizar la prueba y qué evidencia empírica os obligó a cambiar de criterio?\nLímite de las soluciones técnicas: Elegid uno de los fallos documentados y explicad por qué un ajuste puramente algorítmico (p. ej., más datos o mejor RLHF) no basta para resolverlo si no hay cambios adicionales de otra índole, p. ej., de interfaz, marco regulatorio, procesos de desarrollo y evaluación, protocolos de despliegue y rendición de cuentas, etc.]]\n\n[Vuestra reflexión aquí]\n\n\n\n5. Entrega\nLa memoria final (sección plantilla entregable) se entregará en formato PDF a través del Moodle de la asignatura. La fecha límite de entrega es el 23 de diciembre de 2026."
   },
   {
     "objectID": "docs/pretraining.html",
