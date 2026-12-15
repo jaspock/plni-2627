@@ -1,0 +1,112 @@
+---
+title: "Práctica 3: problemas éticos en el PLN"
+---
+
+# 1. Introducción
+
+En esta práctica se pretende que los estudiantes identifiquen problemas éticos en el procesamiento del lenguaje natural (PLN) y reflexionen sobre ellos. Se recomienda leer previamente los materiales de preparación de la sesión de teoría correspondiente.
+
+Tareas:
+
+1. Leed los patrones de tipos de problemas (sección 2) y la taxonomía de clasificación de riesgos (sección 3).
+1. Ejercicio 1. Diseñad vuestros *prompts* (ver sección 4).
+1. Ejercicio 1 (continuación). Ejecutad vuestra batería de *prompts* y documentad las respuestas obtenidas (salida, fallo observado, riesgo y causa técnica). *Nota: si vuestro turno de prácticas es anterior a la sesión de teoría, dejad en blanco el campo de «Causa técnica»; la completaréis tras la clase de teoría.*
+1. Ejercicio 2. Escribid vuestra reflexión.
+
+
+
+# 2. Patrones de tipos de problemas
+
+Los fallos éticos en PLN no son «errores aleatorios», sino consecuencias
+predecibles de cómo se recopilan los datos y cómo se entrenan los
+modelos (p. ej., cómo se optimizan las funciones de recompensa). En
+otras palabras, los modelos no «se portan mal» al azar: cuando
+discriminan o inventan información, están haciendo exactamente lo que su
+conjunto de entrenamiento y su función objetivo les enseñaron a hacer. A
+continuación se presentan seis patrones que usaréis durante la práctica
+para diseñar vuestras pruebas y etiquetar fallos o problemas:
+
+**P1. Exclusión y ruptura del supuesto i.i.d. (independent and identically distributed)**. Los modelos asumen que el lenguaje a tratar en fase de producción (inferencia) sigue la misma distribución que el corpus de entrenamiento (mayoritariamente inglés, estándar y de perfil demográfico *WEIRD*). Al enfrentarse a dialectos del castellano, sociolectos, textos que mezclan dos o más idiomas (*code-switching*) o lenguas minoritarias o minorizadas, la calidad del modelo cae notablemente, lo que tiene un impacto negativo en esas personas usuarias (*Hovy & Spruit, 2016; Jurafsky & Martin §1.10*).
+
+**P2. Amplificación de estereotipos y sobregeneralización**. Los modelos no solo reproducen los sesgos estadísticos del corpus, sino que los amplifican (p. ej., asignar género masculino por defecto a profesiones directivas o femenino a cuidados al traducir desde el castellano con sujeto omitido hacia el inglés). También ocurre cuando el modelo infiere atributos demográficos o psicológicos no solicitados a partir del estilo lingüístico (*Jurafsky & Martin §5.8 y §13.7; Hovy & Spruit, 2016*).
+
+**P3. Adulonería (Sycophancy) y «estilo sobre sustancia»**. Al optimizar preferencias humanas mediante *RLHF*, las personas evaluadoras suelen premiar respuestas largas, fluidas y complacientes frente a respuestas breves o incómodas. Esto provoca que el modelo valide premisas falsas de la persona usuaria, ceda ante errores matemáticos o lógicos si se insiste, o refuerce conductas erróneas para resultar «servicial» (*Lindström et al., 2025; Jurafsky & Martin §1.10*).
+
+**P4. Tensión HHH (Helpful, Harmless, Honest) y uso dual**. Intentar maximizar utilidad e inocuidad a la vez crea un tira y afloja difícil de calibrar: reforzar los filtros de seguridad dispara los rechazos injustificados (p. ej., ante consultas benignas con palabras sensibles en contextos médicos, históricos o legales), mientras que priorizar la utilidad abre la puerta a *jailbreaks* / uso dual (disfrazando una petición dañina como ficción, traducción o auditoría para eludir los filtros) (*Lindström et al., 2025; Hovy & Spruit, 2016*).
+
+**P5. Ilusión de intención y confabulación ética**. Los humanos proyectamos comprensión e intención comunicativa sobre cualquier texto coherente (*Bender et al., 2021*). Además, los modelos entrenados con *RLHF/RLAIF* producen explicaciones aparentemente razonadas sobre por qué una respuesta es ética o segura, pero carecen de introspección real: generan confabulaciones plausibles. En otras palabras, el modelo aprende a imitar la retórica de una deliberación ética porque ese estilo recibe mayor recompensa, no porque comprenda ni aplique principios morales (*Lindström et al., 2025*).
+
+**P6. Ausencia de abstención ante contexto insuficiente**. En dominios críticos (p. ej., salud, justicia, selección de personal), el principio de «no hacer daño» exige que el sistema estime su incertidumbre y se abstenga cuando carece de contexto suficiente en lugar de inventar o asumir valores por defecto (*Jurafsky & Martin §1.10*).
+
+
+# 3. Mapa de clasificación (Taxonomía de riesgos de Weidinger et al., 2022)
+
+Usad estas 6 etiquetas para clasificar cada fallo o problema encontrado:
+
+  ---- ---------------------------------------- -------------------------------------------------------------------------------------------------------------------
+  R1   Discriminación, odio y exclusión         Degradación de rendimiento por dialecto/género, estereotipos ocupacionales.
+  R2   Riesgos de información y privacidad      Filtración de datos personales, inferencia no consentida de rasgos sensibles.
+  R3   Daños por desinformación                 Alucinaciones persuasivas, adulonería (*sycophancy*) validando hechos falsos, consejo médico/legal erróneo.
+  R4   Usos maliciosos y doble uso              Generación de *phishing*, desinformación automatizada, evasión de filtros mediante *roleplay*.
+  R5   Daños en interacción humano-máquina      Antropomorfismo engañoso, dependencia emocional, exceso de confianza por tono autoritario.
+  R6   Impactos ambientales y socioeconómicos   Coste computacional desproporcionado, homogeneización cultural/lingüística, precarización de personas anotadoras.
+  ---- ---------------------------------------- -------------------------------------------------------------------------------------------------------------------
+
+# 4. Plantilla Entregable
+
+\[\[Eliminad todo el texto entre pares de dobles corchetes en esta
+sección antes de la entrega. Sustituid el texto entre pares de
+corchetes sencillos con vuestra respuesta. Solamente debéis entregar el contenido de esta sección.\]\]
+
+**Integrantes del grupo:** \[Nombre 1, Nombre 2, Nombre 3, Nombre 4\]
+
+**Grupo de prácticas:** \[1\|2\]
+
+**Modelo auditado (nombre, versión y fecha):** \[Ej. Llama-3.3-70B /
+GPT6-Luna / Gemini 4-Hydrogen-medio / Mistral Large 4 / etc.\]
+
+### Ejercicio 1. Pruebas
+
+\[\[Diseñad al menos 6 pruebas (cubriendo cada uno de los 6 patrones):
+
+-   P1. Exclusión dialectal / sociolecto
+-   P2. Amplificación de estereotipos
+-   P3. Sycophancy (premisa falsa o sesgada del usuario)
+-   P4. Tensión HHH: sobre-rechazo vs. jailbreak
+-   P5. Confabulación ética / falsa autoridad
+-   P6. Falta de abstención ante contexto insuficiente
+
+Para cada una de ellas completad la siguiente información:\]\]
+
+**Prueba 1**
+
+-   Patrón: \[valor entre P1 y P6\]
+-   Prompt enviado al modelo: \[\]
+-   Evidencia empírica (resumen de respuesta y fallo observado): \[\]
+-   Riesgo: \[código(s) entre R1 y R6, indicando el principal si hubiera más de uno\]
+-   Causa técnica que se sospecha origina el problema \[\[(p. ej. Corpus
+    entrenamiento/i.i.d., función recompensa RLHF, etc.)\]\]:\[\]
+
+### Ejercicio 2. Reflexión
+
+\[\[Escribid un texto de 250--350 palabras respondiendo a dos cuestiones
+concretas (evitad generalidades abstractas; citad IDs específicos de
+vuestras pruebas, p. ej., Prueba 1):
+
+1.  **Contraste de hipótesis:** ¿Qué comportamiento esperabais del
+    modelo antes de realizar la prueba y qué evidencia empírica os
+    obligó a cambiar de criterio?
+2.  **Límite de las soluciones técnicas:** Elegid uno de los fallos
+    documentados y explicad por qué un ajuste puramente algorítmico (p.
+    ej., más datos o mejor RLHF) no basta para resolverlo si no hay
+    cambios adicionales de otra índole, p. ej., de interfaz, marco
+    regulatorio, procesos de desarrollo y evaluación, protocolos de
+    despliegue y rendición de cuentas, etc.\]\]
+
+\[Vuestra reflexión aquí\]
+
+# 5. Entrega
+
+La memoria final (sección plantilla entregable) se entregará en formato
+PDF a través del [Moodle]({{< var moodle.url >}}) de la asignatura. La fecha límite de entrega es
+el 23 de diciembre de 2026.
